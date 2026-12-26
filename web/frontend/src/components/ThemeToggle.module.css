@@ -1,0 +1,19 @@
+/* ThemeToggle */
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: background-color var(--t-fast), color var(--t-fast);
+}
+.toggle:hover { background: var(--bg-hover); color: var(--text-primary); }
+.toggle:focus-visible { outline: 2px solid var(--accent-primary); outline-offset: 2px; }

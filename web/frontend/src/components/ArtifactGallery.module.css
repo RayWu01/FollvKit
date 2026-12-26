@@ -1,0 +1,70 @@
+/* ArtifactGallery · 从 legacy.css 抽取，类名保持语义。 */
+
+
+.artifact-gallery { width: 100%; min-width: 0; margin-top: 16px; border: 1px solid var(--border-default); border-radius: var(--radius-lg); overflow: hidden; background: var(--bg-surface); box-shadow: var(--shadow-card); }
+
+
+.artifact-header, .artifact-footer { display: flex; align-items: center; gap: 10px; padding: 12px 16px; font-size: var(--fs-caption); color: var(--text-secondary); }
+
+
+.artifact-header { border-bottom: 1px solid var(--border-default); font-weight: var(--fw-semibold); }
+
+
+.artifact-count { margin-left: auto; font-variant-numeric: tabular-nums; color: var(--text-muted); }
+
+
+.artifact-stage { position: relative; display: flex; justify-content: center; align-items: center; min-height: 160px; padding: 16px; background: var(--bg-subtle,  var(--bg-subtle)); }
+
+
+.artifact-stage > img, .artifact-stage > video { display: block; max-width: 100%; max-height: min(56vh, 520px); width: auto; height: auto; object-fit: contain; border-radius: var(--radius-md); }
+
+
+.artifact-stage > audio { width: 100%; }
+
+
+.artifact-stage > iframe { width: 100%; height: min(56vh, 520px); border: 0; background: white; }
+
+
+.artifact-html-stage { width: 100%; height: min(56vh, 520px); min-height: 240px; display: flex; justify-content: center; align-items: center; overflow: hidden; }
+
+
+.artifact-html-fit { position: relative; flex-shrink: 0; }
+
+
+.artifact-html-fit iframe { display: block; border: 0; background: white; transform-origin: top left; position: absolute; top: 0; left: 0; }
+
+
+.artifact-arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; display: grid; place-items: center; padding: 0; border: 1px solid var(--border-default); border-radius: 50%; background: var(--bg-surface); color: var(--text-primary); box-shadow: var(--shadow-pop); cursor: pointer; }
+
+
+.artifact-arrow:hover { background: var(--bg-hover); border-color: var(--accent-primary); }
+
+
+.artifact-arrow.previous { left: 10px; }
+
+
+.artifact-arrow.previous svg { transform: rotate(180deg); }
+
+
+.artifact-arrow.next { right: 10px; }
+
+
+.artifact-gallery:focus-visible, .artifact-arrow:focus-visible { outline: 2px solid var(--accent-primary); outline-offset: 2px; }
+
+
+.artifact-footer { border-top: 1px solid var(--border-default); }
+
+
+.artifact-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+
+.artifact-footer a { flex-shrink: 0; }
+
+
+.artifact-hint { padding: 24px; color: var(--text-muted); font-size: var(--fs-body); }
+
+
+.idea-act.next { margin-left: auto; color: var(--accent-primary); }
+
+
+.idea-act.next:hover { background: var(--accent-soft); border-color: transparent; }

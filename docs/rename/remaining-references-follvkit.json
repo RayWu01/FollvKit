@@ -1,0 +1,1880 @@
+{
+  "generated_at": "2026-12-25",
+  "scope": "FollvKit 生产根内全量工作树扫描，排除 .git/.venv/node_modules/.playwright/__pycache__/.pytest_cache/.env；包含 gitignore 用户数据、构建产物与报告快照",
+  "legacy_pattern": "rilooo (case-insensitive)",
+  "allowed_exception_categories": [
+    "history",
+    "legal-attribution",
+    "upstream-attribution",
+    "migration-tool",
+    "migration-test",
+    "migration-record",
+    "migration-policy-doc",
+    "history-media",
+    "false-positive",
+    "migration-tool-build",
+    "user-content"
+  ],
+  "brand_display_or_runtime_hits": [],
+  "files": [
+    {
+      "path": "docs/rename/FollvKit-改名验收报告.md",
+      "category": "migration-record",
+      "reason": "2026-12-25 本次改名验收报告，文档叙述旧名以登记保留项",
+      "occurrences": 43,
+      "lines": [
+        6,
+        10,
+        20,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        51,
+        52,
+        53,
+        54,
+        55,
+        60,
+        61,
+        62,
+        70,
+        75,
+        84,
+        85,
+        99,
+        108,
+        109,
+        115,
+        136,
+        148,
+        173,
+        180,
+        181,
+        182,
+        208,
+        209,
+        223
+      ]
+    },
+    {
+      "path": "docs/rename/Rilooo-改名验收报告.md",
+      "category": "migration-record",
+      "reason": "2026-12-09 旧名改名验收报告/执行指南，不可改写的历史迁移记录",
+      "occurrences": 78,
+      "lines": [
+        1,
+        5,
+        7,
+        13,
+        15,
+        17,
+        24,
+        25,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        47,
+        58,
+        60,
+        62,
+        63,
+        64,
+        65,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        81,
+        82,
+        84,
+        85,
+        90,
+        92,
+        93,
+        94,
+        113,
+        114,
+        115,
+        116,
+        118,
+        119,
+        125,
+        126,
+        127,
+        133,
+        134,
+        136,
+        138,
+        146,
+        147,
+        149,
+        157,
+        172,
+        185,
+        195,
+        204,
+        207,
+        208,
+        209,
+        217,
+        222,
+        224,
+        226,
+        227,
+        229,
+        230,
+        233,
+        238,
+        243,
+        244,
+        246,
+        248,
+        256,
+        261,
+        262
+      ]
+    },
+    {
+      "path": "docs/rename/Rilooo-项目改名执行指南.md",
+      "category": "migration-record",
+      "reason": "2026-12-09 旧名改名验收报告/执行指南，不可改写的历史迁移记录",
+      "occurrences": 36,
+      "lines": [
+        2,
+        5,
+        7,
+        11,
+        17,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        39,
+        87,
+        88,
+        89,
+        91,
+        97,
+        113,
+        114,
+        121,
+        124,
+        125,
+        135,
+        136,
+        137,
+        138,
+        139,
+        145,
+        146,
+        167
+      ]
+    },
+    {
+      "path": "docs/rename/browser-acceptance-v2.json",
+      "category": "migration-record",
+      "reason": "2026-12-09 浏览器验收记录/旧名残留清单，作为历史迁移证据保留",
+      "occurrences": 4,
+      "lines": [
+        3,
+        4,
+        84,
+        89
+      ]
+    },
+    {
+      "path": "docs/rename/browser-storage-recovery.md",
+      "category": "migration-policy-doc",
+      "reason": "2026-12-25 浏览器存储迁移与恢复说明；旧前缀字串仅用于说明一次性迁移兼容范围与历史验收记录",
+      "occurrences": 6,
+      "lines": [
+        3,
+        8,
+        16,
+        34,
+        39,
+        43
+      ]
+    },
+    {
+      "path": "docs/rename/remaining-references-follvkit.json",
+      "category": "migration-record",
+      "reason": "本清单自身含旧名模式与旧路径字符串（逐条登记，供扫描核对）",
+      "occurrences": 30,
+      "lines": [
+        4,
+        72,
+        158,
+        1459,
+        1585,
+        1684,
+        1697,
+        1702,
+        1707,
+        1712,
+        1717,
+        1722,
+        1727,
+        1732,
+        1737,
+        1742,
+        1747,
+        1752,
+        1757,
+        1762,
+        1767,
+        1772,
+        1777,
+        1782,
+        1787,
+        1792,
+        1797,
+        1802,
+        1807,
+        1812
+      ]
+    },
+    {
+      "path": "docs/rename/remaining-references.json",
+      "category": "migration-record",
+      "reason": "2026-12-09 浏览器验收记录/旧名残留清单，作为历史迁移证据保留",
+      "occurrences": 13,
+      "lines": [
+        3,
+        170,
+        211,
+        267,
+        303,
+        355,
+        373,
+        385,
+        975,
+        998,
+        1019,
+        1127,
+        1130
+      ]
+    },
+    {
+      "path": "reports/Batch-001/A/REPORT.md",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "path": "reports/Batch-001/B/REPORT.md",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 58,
+      "lines": [
+        1,
+        10,
+        18,
+        29,
+        52,
+        70,
+        80,
+        82,
+        84,
+        95,
+        96,
+        97,
+        98,
+        99,
+        115,
+        124,
+        127,
+        129,
+        130,
+        131,
+        133,
+        134,
+        137,
+        138,
+        140,
+        142,
+        150,
+        151,
+        152,
+        154,
+        155,
+        164,
+        167,
+        169,
+        179,
+        182,
+        204,
+        207,
+        208,
+        212,
+        220,
+        222,
+        229,
+        233,
+        234,
+        238,
+        243,
+        251,
+        266,
+        274,
+        281,
+        294,
+        313,
+        322,
+        337,
+        338,
+        360,
+        369
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/REPORT.md",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        44
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/analytics.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        55
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/browserStorageMigration.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 13,
+      "lines": [
+        46,
+        47,
+        53,
+        56,
+        60,
+        63,
+        68,
+        71,
+        79,
+        86,
+        87,
+        96,
+        104
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/editorRefresh.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 2,
+      "lines": [
+        20,
+        48
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/harnessSettings.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        272
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/linkifyOutputs.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 6,
+      "lines": [
+        22,
+        30,
+        31,
+        39,
+        51,
+        60
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/pagePersistence.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/questionCards.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        27
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/radarLab.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        284
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/sessionHistory.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 5,
+      "lines": [
+        25,
+        33,
+        36,
+        37,
+        49
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/sidebarNav.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 2,
+      "lines": [
+        205,
+        207
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/skillMedia.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        86
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/toolBudgetCapability.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        11
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/toolBudgetSend.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 2,
+      "lines": [
+        13,
+        15
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/trendCache.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 3,
+      "lines": [
+        88,
+        92,
+        107
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/tests/frontend/whoamiCache.test.mjs",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 5,
+      "lines": [
+        34,
+        37,
+        38,
+        41,
+        77
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/index.html",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 4,
+      "lines": [
+        10,
+        16,
+        38,
+        53
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/package-lock.json",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 2,
+      "lines": [
+        2,
+        8
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/package.json",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        2
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/App.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 15,
+      "lines": [
+        50,
+        68,
+        144,
+        162,
+        292,
+        293,
+        351,
+        355,
+        569,
+        628,
+        696,
+        747,
+        856,
+        919,
+        1201
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/ArtifactGallery.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 2,
+      "lines": [
+        33,
+        56
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/BreakdownStudioArchive.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        35
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/BreakdownStudioNew.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        36
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/BreakdownStudioPage.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        12
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/ChatPage.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 3,
+      "lines": [
+        30,
+        194,
+        195
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/CodexConnection.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        80
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/CodexLogin.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        92
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/ContentWorkspace.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 9,
+      "lines": [
+        30,
+        90,
+        104,
+        174,
+        186,
+        235,
+        236,
+        239,
+        271
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/DashboardPage.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 2,
+      "lines": [
+        60,
+        124
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/ErrorBoundary.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        19
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/HarnessSettings.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 6,
+      "lines": [
+        165,
+        167,
+        252,
+        259,
+        262,
+        268
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/IdeasPage.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 3,
+      "lines": [
+        256,
+        268,
+        631
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/PublishLabDetailDrawer.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        230
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/PublishingQueuePage.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        458
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/RadarLabPage.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 3,
+      "lines": [
+        28,
+        329,
+        437
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/SettingsPanel.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 7,
+      "lines": [
+        104,
+        222,
+        265,
+        728,
+        789,
+        944,
+        956
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/Sidebar.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 3,
+      "lines": [
+        118,
+        262,
+        263
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/ThemeToggle.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/components/WorkbenchPage.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        31
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/lib/api.ts",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 2,
+      "lines": [
+        185,
+        1147
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/lib/browserStorageMigration.ts",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 6,
+      "lines": [
+        2,
+        4,
+        5,
+        20,
+        21,
+        24
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/lib/capabilityMenu.ts",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 3,
+      "lines": [
+        10,
+        280,
+        767
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/lib/planning.ts",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        174
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/lib/publishLab.ts",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        321
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/lib/store.ts",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 4,
+      "lines": [
+        41,
+        72,
+        73,
+        138
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/lib/studioLab.ts",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 3,
+      "lines": [
+        24,
+        25,
+        26
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/lib/trendCache.ts",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/lib/useStudioLabStore.ts",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 2,
+      "lines": [
+        321,
+        347
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/lib/whoami.ts",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        5
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/lib/workbench/sources.ts",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        33
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/main.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "path": "reports/Batch-001/C/web/frontend/src/pages/StoryBoardStudioPage.tsx",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 13,
+      "lines": [
+        381,
+        390,
+        398,
+        411,
+        465,
+        466,
+        566,
+        567,
+        879,
+        1253,
+        1344,
+        1849,
+        1877
+      ]
+    },
+    {
+      "path": "reports/Batch-001/D/REPORT.md",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 9,
+      "lines": [
+        59,
+        94,
+        102,
+        114,
+        121,
+        122,
+        123,
+        126,
+        156
+      ]
+    },
+    {
+      "path": "reports/Batch-001/E/REPORT.md",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 9,
+      "lines": [
+        18,
+        28,
+        72,
+        73,
+        91,
+        109,
+        140,
+        144,
+        158
+      ]
+    },
+    {
+      "path": "reports/Batch-001/Issues-snapshot.md",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 2,
+      "lines": [
+        1,
+        23
+      ]
+    },
+    {
+      "path": "reports/Batch-002/RI-006-and-G9-plan.md",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 40,
+      "lines": [
+        4,
+        15,
+        16,
+        18,
+        26,
+        27,
+        28,
+        29,
+        37,
+        47,
+        48,
+        54,
+        64,
+        65,
+        76,
+        80,
+        81,
+        82,
+        83,
+        87,
+        88,
+        112,
+        122,
+        125,
+        128,
+        154,
+        157,
+        158,
+        159,
+        160,
+        161,
+        163,
+        169,
+        170,
+        172,
+        182,
+        186,
+        206,
+        207,
+        210
+      ]
+    },
+    {
+      "path": "reports/baseline-20261213-duo/RI-001.md",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 7,
+      "lines": [
+        10,
+        25,
+        28,
+        29,
+        38,
+        40,
+        57
+      ]
+    },
+    {
+      "path": "reports/baseline-20261213-duo/_audit_a_sandbox/tmp/pytest_cache/v/cache/lastfailed",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 1,
+      "lines": [
+        4
+      ]
+    },
+    {
+      "path": "reports/baseline-20261213-duo/_audit_a_sandbox/tmp/pytest_cache/v/cache/nodeids",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 20,
+      "lines": [
+        145,
+        146,
+        225,
+        226,
+        230,
+        231,
+        232,
+        235,
+        239,
+        283,
+        386,
+        387,
+        388,
+        390,
+        391,
+        392,
+        441,
+        766,
+        767,
+        768
+      ]
+    },
+    {
+      "path": "reports/baseline-20261213-duo/_audit_a_sandbox/tmp/pytest_curated.out",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 6,
+      "lines": [
+        28,
+        35,
+        129,
+        132,
+        134,
+        139
+      ]
+    },
+    {
+      "path": "reports/baseline-20261213-duo/_audit_a_sandbox/tmp/v_cmds.out",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 3,
+      "lines": [
+        2,
+        5,
+        10
+      ]
+    },
+    {
+      "path": "reports/baseline-20261213-duo/_audit_a_sandbox/tmp/v_docs.out",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 9,
+      "lines": [
+        23,
+        24,
+        34,
+        35,
+        54,
+        66,
+        67,
+        68,
+        69
+      ]
+    },
+    {
+      "path": "reports/baseline-20261213-duo/基线检查.md",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 2,
+      "lines": [
+        1,
+        3
+      ]
+    },
+    {
+      "path": "reports/baseline-20261213-duo/技术审计.md",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 46,
+      "lines": [
+        1,
+        13,
+        19,
+        32,
+        33,
+        35,
+        36,
+        37,
+        41,
+        45,
+        46,
+        54,
+        62,
+        63,
+        66,
+        70,
+        71,
+        73,
+        78,
+        87,
+        88,
+        89,
+        90,
+        93,
+        94,
+        100,
+        102,
+        130,
+        132,
+        139,
+        147,
+        154,
+        166,
+        176,
+        177,
+        187,
+        192,
+        211,
+        212,
+        213,
+        214,
+        217,
+        218,
+        228,
+        230,
+        231
+      ]
+    },
+    {
+      "path": "reports/baseline-20261213-duo/暂存区旧包引用.txt",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 31,
+      "lines": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "path": "reports/baseline-20261213-duo/资产审计.md",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 12,
+      "lines": [
+        11,
+        40,
+        41,
+        54,
+        62,
+        70,
+        92,
+        128,
+        131,
+        161,
+        181,
+        183
+      ]
+    },
+    {
+      "path": "reports/baseline-20261213-duo/路径清单.csv",
+      "category": "history",
+      "reason": "本地审计/基线报告快照（gitignore），保留为历史评估记录",
+      "occurrences": 184,
+      "lines": [
+        25,
+        86,
+        246,
+        280,
+        509,
+        510,
+        511,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520,
+        521,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530,
+        531,
+        532,
+        533,
+        534,
+        535,
+        536,
+        537,
+        538,
+        539,
+        540,
+        541,
+        542,
+        543,
+        544,
+        545,
+        546,
+        547,
+        548,
+        549,
+        550,
+        551,
+        552,
+        553,
+        554,
+        555,
+        556,
+        557,
+        558,
+        559,
+        560,
+        561,
+        562,
+        563,
+        564,
+        565,
+        566,
+        567,
+        568,
+        569,
+        570,
+        571,
+        572,
+        573,
+        574,
+        575,
+        576,
+        577,
+        578,
+        579,
+        580,
+        581,
+        582,
+        583,
+        584,
+        585,
+        586,
+        587,
+        588,
+        589,
+        590,
+        591,
+        592,
+        593,
+        594,
+        595,
+        596,
+        597,
+        598,
+        599,
+        600,
+        601,
+        602,
+        603,
+        604,
+        605,
+        606,
+        607,
+        638,
+        639,
+        640,
+        641,
+        642,
+        643,
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        665,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693,
+        694,
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        721,
+        722,
+        1141,
+        1142,
+        1171,
+        1172
+      ]
+    },
+    {
+      "path": "scripts/browser_storage_migration.js",
+      "category": "migration-tool",
+      "reason": "浏览器存储一次性迁移/主题预加载兼容段；旧前缀字串仅用于迁移",
+      "occurrences": 3,
+      "lines": [
+        6,
+        13,
+        19
+      ]
+    },
+    {
+      "path": "scripts/migrate_to_follvkit.py",
+      "category": "migration-tool",
+      "reason": "2026-12-25 新一次性迁移工具的旧名来源常量（环境变量前缀/旧文件名/旧状态目录）与 docstring",
+      "occurrences": 6,
+      "lines": [
+        1,
+        39,
+        41,
+        43,
+        45,
+        330
+      ]
+    },
+    {
+      "path": "scripts/migrate_to_rilooo.py",
+      "category": "migration-tool",
+      "reason": "2026-12-09 历史一次性迁移工具，按任务书保留不删，不改为新迁移主路径",
+      "occurrences": 9,
+      "lines": [
+        1,
+        8,
+        9,
+        10,
+        35,
+        37,
+        39,
+        152,
+        258
+      ]
+    },
+    {
+      "path": "tests/frontend/browserStorageMigration.test.mjs",
+      "category": "migration-test",
+      "reason": "浏览器存储迁移单元测试，含两代旧前缀样例",
+      "occurrences": 23,
+      "lines": [
+        43,
+        45,
+        48,
+        68,
+        72,
+        76,
+        78,
+        82,
+        86,
+        87,
+        89,
+        92,
+        97,
+        99,
+        101,
+        113,
+        117,
+        122,
+        125,
+        132,
+        140,
+        144,
+        148
+      ]
+    },
+    {
+      "path": "tests/test_migrate_to_follvkit.py",
+      "category": "migration-test",
+      "reason": "一次性本地数据迁移工具测试，含旧文件名/旧前缀合成样例",
+      "occurrences": 30,
+      "lines": [
+        1,
+        22,
+        25,
+        29,
+        33,
+        35,
+        39,
+        40,
+        41,
+        42,
+        58,
+        59,
+        60,
+        73,
+        78,
+        84,
+        89,
+        112,
+        120,
+        122,
+        124,
+        133,
+        145,
+        150,
+        161,
+        162,
+        164,
+        167,
+        168,
+        169
+      ]
+    },
+    {
+      "path": "tmp/check_bar.py",
+      "category": "user-content",
+      "reason": "本地临时工作脚本与日志（gitignore），未纳入生产代码",
+      "occurrences": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "path": "tmp/check_counts.py",
+      "category": "user-content",
+      "reason": "本地临时工作脚本与日志（gitignore），未纳入生产代码",
+      "occurrences": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "path": "tmp/engage_patch.py",
+      "category": "user-content",
+      "reason": "本地临时工作脚本与日志（gitignore），未纳入生产代码",
+      "occurrences": 3,
+      "lines": [
+        9,
+        11,
+        14
+      ]
+    },
+    {
+      "path": "tmp/polish_engage.py",
+      "category": "user-content",
+      "reason": "本地临时工作脚本与日志（gitignore），未纳入生产代码",
+      "occurrences": 3,
+      "lines": [
+        10,
+        11,
+        14
+      ]
+    },
+    {
+      "path": "tmp/rilooo-web.log",
+      "category": "user-content",
+      "reason": "本地临时工作脚本与日志（gitignore），未纳入生产代码",
+      "occurrences": 2,
+      "lines": [
+        1,
+        2
+      ]
+    },
+    {
+      "path": "tmp/split_notes.py",
+      "category": "user-content",
+      "reason": "本地临时工作脚本与日志（gitignore），未纳入生产代码",
+      "occurrences": 1,
+      "lines": [
+        3
+      ]
+    },
+    {
+      "path": "tmp/verify_engage_ui.py",
+      "category": "user-content",
+      "reason": "本地临时工作脚本与日志（gitignore），未纳入生产代码",
+      "occurrences": 1,
+      "lines": [
+        8
+      ]
+    },
+    {
+      "path": "tmp/verify_engagement.py",
+      "category": "user-content",
+      "reason": "本地临时工作脚本与日志（gitignore），未纳入生产代码",
+      "occurrences": 2,
+      "lines": [
+        6,
+        10
+      ]
+    },
+    {
+      "path": "tmp/verify_note_samples.py",
+      "category": "user-content",
+      "reason": "本地临时工作脚本与日志（gitignore），未纳入生产代码",
+      "occurrences": 4,
+      "lines": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "path": "tmp/xhs_note_check.py",
+      "category": "user-content",
+      "reason": "本地临时工作脚本与日志（gitignore），未纳入生产代码",
+      "occurrences": 1,
+      "lines": [
+        6
+      ]
+    },
+    {
+      "path": "tmp/xhs_repair_cover.py",
+      "category": "user-content",
+      "reason": "本地临时工作脚本与日志（gitignore），未纳入生产代码",
+      "occurrences": 3,
+      "lines": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "path": "web/frontend/dist/assets/index-B-kxUqIV.js",
+      "category": "migration-tool-build",
+      "reason": "前端构建产物中仅剩带截止日期的一次性浏览器迁移常量，随构建生成",
+      "occurrences": 1,
+      "lines": [
+        137
+      ]
+    },
+    {
+      "path": "web/frontend/dist/index.html",
+      "category": "migration-tool-build",
+      "reason": "前端构建产物中仅剩带截止日期的一次性浏览器迁移常量，随构建生成",
+      "occurrences": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "path": "web/frontend/index.html",
+      "category": "migration-tool",
+      "reason": "浏览器存储一次性迁移/主题预加载兼容段；旧前缀字串仅用于迁移",
+      "occurrences": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "path": "web/frontend/src/lib/browserStorageMigration.ts",
+      "category": "migration-tool",
+      "reason": "浏览器存储一次性迁移模块；旧前缀 easel/rilooo 仅用于迁移",
+      "occurrences": 5,
+      "lines": [
+        2,
+        4,
+        11,
+        26,
+        27
+      ]
+    }
+  ],
+  "legacy_filenames": [
+    {
+      "path": "docs/rename/Rilooo-改名验收报告.md",
+      "category": "migration-record",
+      "reason": "历史迁移记录/验收报告/清单文件名，保留为历史记录"
+    },
+    {
+      "path": "docs/rename/Rilooo-项目改名执行指南.md",
+      "category": "migration-record",
+      "reason": "历史迁移记录/验收报告/清单文件名，保留为历史记录"
+    },
+    {
+      "path": "outputs/2026-12-07-<测试>/.rilooo-content.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/2026-12-07-<测试>/.rilooo.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/2026经济高频词-词元/.rilooo-content.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/2026经济高频词-词元/.rilooo.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/.rilooo.lock",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/_trash/家族群转发核实3步/.rilooo-content.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/_trash/家族群转发核实3步/.rilooo.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/content-a7758f68be9e/.rilooo-content.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/content-a7758f68be9e/.rilooo.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/content-c480ec83dcfb/.rilooo-content.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/content-c480ec83dcfb/.rilooo.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/海外冲突视频核实/.rilooo-content.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/海外冲突视频核实/.rilooo.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/爸妈转的遗产新规/.rilooo-content.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/爸妈转的遗产新规/.rilooo.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/眼病视角二创/.rilooo-content.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/眼病视角二创/.rilooo.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/遗产新规家族群核实/.rilooo-content.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "outputs/遗产新规家族群核实/.rilooo.json",
+      "category": "user-content",
+      "reason": "用户真实内容元数据/锁文件的旧文件名；按任务书未对真实 outputs 执行 --apply，等待主管运行 scripts/migrate_to_follvkit.py --apply"
+    },
+    {
+      "path": "reports/baseline-20261213-duo/_audit_a_sandbox/tmp/pytest-of-ray/pytest-1/test_skip_keeps_existing_openc0/home/.openclaw-rilooo/openclaw.json",
+      "category": "history",
+      "reason": "历史审计沙箱快照中的旧目录名（gitignore 报告产物）"
+    },
+    {
+      "path": "scripts/migrate_to_rilooo.py",
+      "category": "migration-tool",
+      "reason": "2026-12-09 历史迁移工具文件名，保留为历史记录"
+    },
+    {
+      "path": "tmp/rilooo-web.log",
+      "category": "user-content",
+      "reason": "临时日志文件（gitignore），未纳入生产代码"
+    }
+  ],
+  "binary_brand_media_needs_manual_review": [
+    {
+      "path": "assets/icon.png",
+      "reason": "迁移前重制的图标位图可能含旧字标/图形，未做像素伪造替换"
+    },
+    {
+      "path": "assets/icon-transparent.png",
+      "reason": "迁移前重制的图标位图可能含旧字标/图形，未做像素伪造替换"
+    },
+    {
+      "path": "assets/icon-noword.png",
+      "reason": "迁移前重制的图标位图可能含旧字标/图形，未做像素伪造替换"
+    },
+    {
+      "path": "assets/readme/brand.png",
+      "reason": "README 浅色字标位图，可能可见旧品牌文字，保留原图"
+    },
+    {
+      "path": "assets/readme/brand-dark.png",
+      "reason": "README 深色字标位图，可能可见旧品牌文字，保留原图"
+    },
+    {
+      "path": "assets/readme/poster.png",
+      "reason": "README 产品海报位图，可能可见旧品牌文字，保留原图"
+    },
+    {
+      "path": "assets/readme/features/*.png",
+      "reason": "功能截图可能显示旧品牌界面/文字，保留原图"
+    },
+    {
+      "path": "assets/readme/showcase/*",
+      "reason": "演示截图/封面可能显示旧品牌界面，保留原图"
+    },
+    {
+      "path": "web/static/follvkit-icon.png",
+      "reason": "由旧文件名改名而来，位图内容可能仍为旧字标，保留原图"
+    },
+    {
+      "path": "web/static/follvkit-icon-transparent.png",
+      "reason": "由旧文件名改名而来，位图内容可能仍为旧字标，保留原图"
+    },
+    {
+      "path": "web/static/showcase/*",
+      "reason": "项目页展示媒体可能显示旧品牌界面，保留原媒"
+    },
+    {
+      "path": ".github/pr-assets/skill-gallery/*.jpg",
+      "reason": "PR 展示截图可能显示旧品牌界面，保留原图"
+    },
+    {
+      "path": "assets/brand/bird/png/*",
+      "reason": "历史圆鸟品牌标记位图（历史资产），保留不重制"
+    },
+    {
+      "path": "assets/readme/logos/*",
+      "reason": "上游/合作机构标识位图，保留原图"
+    }
+  ],
+  "summary": {
+    "files_with_legacy_name_in_working_tree": 96,
+    "legacy_filenames": 24,
+    "unclassified_files": 0
+  }
+}

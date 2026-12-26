@@ -1,0 +1,25 @@
+/* 品牌图标：用 mask 把彩色品牌 logo 染成当前文字色 */
+.icon { position: relative; display: block; flex-shrink: 0; }
+.mark {
+  position: absolute;
+  inset: 0 3px 3px 0;
+  background: currentColor;
+  mask-size: contain;
+  mask-position: center;
+  mask-repeat: no-repeat;
+}
+.action {
+  position: absolute;
+  right: -5px;
+  bottom: -5px;
+  width: 15px;
+  height: 15px;
+  padding: 1px;
+  border-radius: 50%;
+  background: var(--bg-surface);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

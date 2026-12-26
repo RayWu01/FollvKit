@@ -1,0 +1,14 @@
+/* RunRecovery · 断点续接提示 */
+.recovery {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  margin-block: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-card);
+  font-size: var(--fs-small);
+  color: var(--text-secondary);
+}

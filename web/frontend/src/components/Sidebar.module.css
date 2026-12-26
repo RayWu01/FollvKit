@@ -1,0 +1,272 @@
+.sidebar {
+  width: var(--sidebar-width);
+  min-width: var(--sidebar-width);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-subtle);
+  border-right: 1px solid var(--border-default);
+  overflow: hidden;
+}
+
+/* ---------- 品牌 ---------- */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-5) var(--space-4) var(--space-3);
+}
+.brandIcon { width: 24px; height: 24px; object-fit: contain; }
+.brandName {
+  flex: 1;
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+/* ---------- 主导航 ---------- */
+/* 13 个一级入口共 478px。矮窗口（1080p 笔记本以下）里不能让它把会话列表和
+   底部状态栏挤出去：导航区可收缩、自己滚动，会话列表保底 96px。 */
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 0 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 0 var(--space-2) var(--space-3);
+}
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  /* 导航区在矮窗口里会收缩滚动：条目自身不能参与 flex 收缩，否则顶层
+     「工作台 / 模型用量」会被压到文字最小高度（20px），高度明显比组行矮一截。 */
+  flex: 0 0 auto;
+  height: 34px;
+  min-height: 34px;
+  min-width: 0;
+  padding: 0 var(--space-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: var(--fs-body);
+  text-align: left;
+  transition: background-color var(--t-fast), color var(--t-fast);
+}
+.navItem:hover { background: var(--bg-hover); color: var(--text-primary); }
+.navActive {
+  background: var(--bg-surface);
+  color: var(--accent-primary);
+  font-weight: var(--fw-medium);
+  box-shadow: var(--shadow-card);
+}
+.navActive:hover { background: var(--bg-surface); color: var(--accent-primary); }
+.navIcon { display: inline-flex; width: 18px; justify-content: center; color: currentColor; flex-shrink: 0; }
+.navLabel {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---------- 二级分组（选题） ---------- */
+/* 分组行本身不是页面：展开/收起用，落在子页时才点亮，避免和中途页抢焦点。 */
+.navGroup { display: flex; flex: 0 0 auto; flex-direction: column; gap: 2px; min-width: 0; }
+.navGroupActive { color: var(--text-primary); }
+.navGroupLabel {
+  flex: 1;
+  min-width: 0;
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.navChildren {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  /* 子项左侧让出图标宽度，但保留一根竖线，读起来仍是「属于上面那一项」 */
+  margin-left: calc(var(--space-2) + 9px);
+  padding-left: var(--space-2);
+  border-left: 1px solid var(--border-default);
+}
+/* 二级入口：字号略小、高度略矮，同时保持 32px 以上的可点区域 */
+.navSub {
+  height: 32px;
+  min-height: 32px;
+  font-size: var(--fs-small);
+}
+
+/* ---------- 会话列表 ---------- */
+.sessions {
+  flex: 1 1 auto;
+  min-height: 96px;
+  overflow-y: auto;
+  padding: var(--space-3) var(--space-2) var(--space-2);
+  border-top: 1px solid var(--border-default);
+}
+.sectionHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--space-2) var(--space-2);
+}
+.sectionTitle {
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-medium);
+  color: var(--text-muted);
+}
+.sessionList { display: flex; flex-direction: column; gap: 1px; }
+.sessionEmpty {
+  padding: var(--space-2);
+  font-size: var(--fs-caption);
+  color: var(--text-muted);
+}
+
+.session {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  height: 32px;
+  padding: 0 var(--space-1) 0 var(--space-2);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  color: var(--text-secondary);
+  font-size: var(--fs-small);
+  transition: background-color var(--t-fast), color var(--t-fast);
+}
+.session:hover { background: var(--bg-hover); color: var(--text-primary); }
+.sessionActive { background: var(--bg-surface); color: var(--text-primary); box-shadow: var(--shadow-card); }
+.sessionTitle {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.renameInput {
+  width: 100%;
+  height: 26px;
+  padding: 0 var(--space-2);
+  border: 1px solid var(--accent-primary);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: var(--fs-small);
+  outline: none;
+}
+
+.sessionMenuWrap { position: relative; flex-shrink: 0; }
+.sessionMenuBtn { opacity: 0; }
+.session:hover .sessionMenuBtn,
+.session:focus-within .sessionMenuBtn,
+.sessionMenuBtn:focus-visible { opacity: 1; }
+
+.sessionMenu {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 2px);
+  z-index: var(--z-sticky);
+  min-width: 140px;
+  padding: var(--space-1);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow-pop);
+}
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  height: 30px;
+  padding: 0 var(--space-2);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: var(--fs-small);
+  text-align: left;
+}
+.menuItem:hover { background: var(--bg-hover); color: var(--text-primary); }
+.menuDanger:hover { background: var(--status-danger-bg); color: var(--status-danger-fg); }
+
+.archivedToggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  width: 100%;
+  padding: var(--space-2);
+  border: 0;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: var(--fs-caption);
+  text-align: left;
+}
+.archivedToggle:hover { color: var(--text-secondary); }
+.chevron { display: inline-flex; transition: transform var(--t-fast); }
+.chevronOpen { transform: rotate(90deg); }
+
+/* ---------- 底部状态 ---------- */
+.footer {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-3);
+  border-top: 1px solid var(--border-default);
+  font-size: var(--fs-caption);
+  color: var(--text-secondary);
+}
+.statusDot {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--status-success-fg);
+}
+.offline { background: var(--status-danger-fg); }
+.statusText {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+
+/* 表单未保存时：侧栏抬到页面浮层之上，切页仍可点（切换前由 App 确认）。 */
+.elevated {
+  position: relative;
+  z-index: 1100;
+}
+
+
+/* ==========================================================================
+   窄屏：侧栏收成 56px 图标轨，主内容获得可用宽度（否则 390px 只剩 158px，
+   任何页面都会横向溢出）。标签隐藏，但保留 title 与可点击区域。
+   ========================================================================== */
+@media (max-width: 900px) {
+  .sidebar { width: 56px; min-width: 56px; }
+  .brand { justify-content: center; padding: 12px 0 6px; }
+  .brandName { display: none; }
+  .brand button { display: none; }
+  .nav { padding: 0 6px 8px; align-items: stretch; }
+  .navItem { font-size: 0; justify-content: center; padding: 0; gap: 0; }
+  .navIcon { width: 18px; }
+  .navGroupLabel, .navLabel { display: none; }
+  .chevron { display: none; }
+  .navChildren { margin-left: 0; padding-left: 0; border-left: 0; }
+  .navSub { height: 32px; }
+  .sessions { display: none; }
+  .footer { justify-content: center; gap: 4px; padding: 8px 4px; }
+  .footer .statusText { display: none; }
+  .footer button { font-size: 0; padding: 0 4px; }
+}

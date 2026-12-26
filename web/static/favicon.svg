@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="FollvKit">
+  <title>FollvKit</title>
+  <rect x="0" y="0" width="1024" height="1024" rx="224" fill="#14202B"/>
+  <path d="M293,278 H561 A17,17 0 0 1 578,295 V369 A17,17 0 0 1 561,386 H388 V480 H511 A17,17 0 0 1 528,497 V567 A17,17 0 0 1 511,584 H388 V751 A17,17 0 0 1 371,768 H293 A17,17 0 0 1 276,751 V295 A17,17 0 0 1 293,278 Z" fill="#F7F7F4"/>
+  <rect x="634" y="256" width="130" height="130" rx="32" fill="#C2410C"/>
+</svg>

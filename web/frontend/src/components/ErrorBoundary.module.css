@@ -1,0 +1,24 @@
+/* ErrorBoundary · 白屏兜底 */
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  height: 100%;
+  padding: var(--space-10);
+  text-align: center;
+  background: var(--bg-app);
+  color: var(--text-primary);
+}
+.icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-md);
+  background: var(--status-danger-bg);
+  color: var(--status-danger-fg);
+}
+.title { font-size: var(--fs-h2); font-weight: var(--fw-semibold); }
+.text { max-width: 44ch; font-size: var(--fs-small); line-height: var(--lh-snug); color: var(--text-secondary); }

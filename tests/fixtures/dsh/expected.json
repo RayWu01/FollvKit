@@ -1,0 +1,23 @@
+{
+  "session_id": "11111111-2222-4333-8444-555555555555",
+  "fixture_root": "tests/fixtures/dsh/sessions",
+  "turn_window_ms": [
+    1796000000000,
+    1796000005000
+  ],
+  "first_two_turns": {
+    "turn_count": 2,
+    "request_count": 3,
+    "missing_requests": 0,
+    "input_tokens": 26325,
+    "output_tokens": 1167,
+    "cached_input_tokens": 11776,
+    "execution_status": "failed",
+    "resolved_model": "fixture/model-1",
+    "resolved_provider": "fixture-provider"
+  },
+  "all_turns": {
+    "turn_count": 3,
+    "request_count": 4
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "checks": {
+    "title": "Rilooo",
+    "brand_rilooo": true,
+    "uppercase_in_body": false,
+    "legacy_keys": [],
+    "theme": "dark",
+    "pages": {
+      "dashboard": {
+        "chars": 631,
+        "error_boundary": false,
+        "screenshot": "02-page-dashboard.png"
+      },
+      "chat": {
+        "chars": 296,
+        "error_boundary": false,
+        "screenshot": null
+      },
+      "ideas": {
+        "chars": 5525,
+        "error_boundary": false,
+        "screenshot": null
+      },
+      "trends": {
+        "chars": 860,
+        "error_boundary": false,
+        "screenshot": "02-page-trends.png"
+      },
+      "breakdown": {
+        "chars": 2752,
+        "error_boundary": false,
+        "screenshot": null
+      },
+      "calendar": {
+        "chars": 471,
+        "error_boundary": false,
+        "screenshot": null
+      },
+      "publish": {
+        "chars": 1601,
+        "error_boundary": false,
+        "screenshot": "02-page-publish.png"
+      },
+      "publishLab": {
+        "chars": 346,
+        "error_boundary": false,
+        "screenshot": null
+      },
+      "skills": {
+        "chars": 12708,
+        "error_boundary": false,
+        "screenshot": "02-page-skills.png"
+      },
+      "outputs": {
+        "chars": 1434,
+        "error_boundary": false,
+        "screenshot": "02-page-outputs.png"
+      },
+      "media": {
+        "chars": 749,
+        "error_boundary": false,
+        "screenshot": null
+      },
+      "accounts": {
+        "chars": 387,
+        "error_boundary": false,
+        "screenshot": null
+      },
+      "profile": {
+        "chars": 362,
+        "error_boundary": false,
+        "screenshot": null
+      },
+      "usage": {
+        "chars": 1939,
+        "error_boundary": false,
+        "screenshot": "02-page-usage.png"
+      }
+    },
+    "settings_brand": true,
+    "settings_uppercase": false,
+    "light_theme": "light",
+    "/onepage": {
+      "title": "Rilooo",
+      "brand": true,
+      "uppercase": false
+    },
+    "/static/main.html": {
+      "title": "Rilooo - 让好内容自然发生",
+      "brand": true,
+      "uppercase": false
+    },
+    "uppercase_in_html": false,
+    "easel_in_html": false,
+    "fresh_theme": "light"
+  },
+  "bad": [],
+  "console_errors": [],
+  "page_errors": []
+}

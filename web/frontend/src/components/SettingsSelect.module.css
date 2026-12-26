@@ -1,0 +1,116 @@
+/* SettingsSelect · 从 legacy.css 抽取，类名保持语义。 */
+
+
+
+.settings-overlay .spin { width: 11px; height: 11px; flex: none; border: 2px solid rgba(63,86,168,.45); border-top-color: var(--accent-primary); border-radius: 50%; animation: st-spin .8s linear infinite; }
+
+
+
+.settings-overlay .settings-native-models .settings-select-wrap { flex: 1; min-width: 0; }
+
+
+
+.settings-select-wrap { display: block; width: 100%; }
+
+
+
+.settings-select { min-height: 34px; font: inherit; font-size: var(--fs-caption); text-align: left; }
+
+
+
+.settings-select svg { flex-shrink: 0; color: var(--text-muted); }
+
+
+
+.settings-select:focus-visible { outline: none; border-color: #9db3d8; box-shadow: var(--shadow-card); }
+
+
+
+.settings-select:disabled { background: var(--bg-subtle); color: var(--text-muted); cursor: not-allowed; }
+
+
+
+.settings-overlay .settings-engine-control .settings-select-wrap { flex: 1; min-width: 0; }
+
+
+
+.settings-overlay .thinking-controls .settings-select { min-width: 0; max-width: 100%; font-size: var(--fs-caption); border: 1px solid var(--border-default); border-radius: var(--radius-sm); background: var(--bg-surface); color: var(--text-primary); }
+
+
+
+.settings-overlay .fetch-btn .spin { width: 10px; height: 10px; border-width: 1.5px; }
+
+
+
+
+/* 自定义供应商行的协议选择：与行内 mock 输入同风格，宽度收敛 */
+/* 协议触发器：与行内 mock 输入同款外框，点开浮层选择（浮层复用 .model-dd 视觉） */
+.proto-trigger {
+  display: inline-flex; align-items: center; justify-content: space-between; gap: 6px;
+  min-width: 0; width: 100%; padding: 6px 9px; font-size: var(--fs-caption); cursor: pointer;
+  border: 1px solid var(--border-default); border-radius: var(--radius-md); background: var(--bg-app);
+  color: var(--text-primary); position: relative; user-select: none;
+}
+
+
+
+.proto-trigger:hover { border-color: #9db3d8; }
+
+
+
+.proto-trigger .proto-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+
+
+
+.settings-overlay .thinking-controls .settings-select-wrap { width: auto; min-width: 0; }
+/* ---- 下拉浮层（原在 static/dropdown.css，全局类名含旧变量；迁入模块并改用 token） ---- */
+.model-dd {
+  z-index: 100;
+  min-width: 0;
+  max-width: 380px;
+  max-height: 240px;
+  overflow: auto;
+  padding: var(--space-1);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-pop);
+}
+.dd-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: 6px var(--space-2);
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-caption);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+.dd-item:hover, .dd-item:focus-visible, .dd-item.active { background: var(--accent-soft); }
+.dd-item small { color: var(--text-muted); font-size: 11px; }
+.dd-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  color: var(--text-muted);
+  font-size: var(--fs-caption);
+}
+.dd-pull {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-3);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--accent-primary);
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-medium);
+  cursor: pointer;
+}
+.dd-pull:hover:not(:disabled) { background: color-mix(in srgb, var(--accent-primary) 16%, var(--bg-surface)); }
+.dd-pull:disabled { opacity: 0.6; cursor: default; }

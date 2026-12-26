@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#1F3A34"/>
+  <rect x="0" y="1180" width="1080" height="740" fill="#27473F"/>
+  <circle cx="840" cy="380" r="190" fill="#E9C46A" opacity="0.18"/>
+  <text x="110" y="560" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="112" fill="#F5F2EC">看房时</text>
+  <text x="110" y="700" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="112" fill="#F5F2EC">怎么判断</text>
+  <text x="110" y="840" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="112" fill="#E9C46A">房间吵不吵</text>
+  <text x="110" y="1040" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="54" fill="#C9D6D2">开窗 · 关窗 · 走廊，1 分钟听完</text>
+  <text x="110" y="1520" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="46" fill="#9DB5AE">封面候选 A · 演示生成</text>
+</svg>

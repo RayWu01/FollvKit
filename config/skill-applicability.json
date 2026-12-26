@@ -1,0 +1,116 @@
+{
+  "_comment": "技能在内容编辑器里的适用范围。zone: copy=改文案，visual=出素材，publish=发布前检查；platforms 为空表示通用。编辑器按这份配置决定按钮出现在哪。",
+  "actions": [
+    {
+      "key": "rewrite",
+      "label": "重写这一版",
+      "skill": "xhs-note-creator",
+      "summary": "按平台口吻重写标题、正文和话题",
+      "zone": "copy",
+      "platforms": [
+        "xiaohongshu"
+      ],
+      "formats": [
+        "image",
+        "video"
+      ],
+      "touches": [
+        "标题",
+        "正文",
+        "标签"
+      ]
+    },
+    {
+      "key": "hook",
+      "label": "生成开头",
+      "skill": "skill-hook-generator",
+      "summary": "给正文开头写一个更抓人的版本",
+      "zone": "copy",
+      "platforms": [],
+      "formats": [
+        "image",
+        "video",
+        "article",
+        "post"
+      ],
+      "touches": [
+        "正文开头"
+      ]
+    },
+    {
+      "key": "seo",
+      "label": "搜索词优化",
+      "skill": "skill-seo-quality",
+      "summary": "把平台搜索词排进标题和话题",
+      "zone": "copy",
+      "platforms": [
+        "xiaohongshu",
+        "douyin",
+        "zhihu",
+        "wechat-oa",
+        "bilibili",
+        "toutiao"
+      ],
+      "formats": [
+        "image",
+        "video",
+        "article"
+      ],
+      "touches": [
+        "标题",
+        "标签"
+      ]
+    },
+    {
+      "key": "quality",
+      "label": "合规检查",
+      "skill": "skill-quality-gate",
+      "summary": "查敏感词、绝对化用语和平台规则",
+      "zone": "quality",
+      "platforms": [],
+      "formats": [
+        "image",
+        "video",
+        "article",
+        "post"
+      ],
+      "touches": [
+        "只读"
+      ]
+    },
+    {
+      "key": "cards",
+      "label": "生成卡片图",
+      "skill": "card-xiaohongshu",
+      "summary": "把正文渲染成 1080×1440 小红书卡片组",
+      "zone": "visual",
+      "platforms": [
+        "xiaohongshu"
+      ],
+      "formats": [
+        "image"
+      ],
+      "touches": [
+        "素材池"
+      ]
+    },
+    {
+      "key": "poster",
+      "label": "生成封面海报",
+      "skill": "poster-hero",
+      "summary": "生成一张竖版封面海报，写进素材池",
+      "zone": "visual",
+      "platforms": [
+        "xiaohongshu",
+        "wechat-oa"
+      ],
+      "formats": [
+        "image",
+        "article"
+      ],
+      "touches": [
+        "素材池"
+      ]
+    }
+  ]
+}

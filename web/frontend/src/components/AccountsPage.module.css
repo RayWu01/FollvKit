@@ -1,0 +1,167 @@
+/* AccountsPage · 从 legacy.css 抽取，类名保持语义。 */
+
+
+
+/* 页面滚动与 --page-top/gutter/bottom 留白统一由全局 .page-scroll 提供。 */
+
+
+.skills-page-head, .skills-body, .accounts-page > *, .gallery-head,
+.gallery-filters, .gallery-grid, .profile-page > *, .dash-hero, .dash-stats, .dash-grid {
+  max-width: var(--page-max);
+}
+
+
+
+/* Modal / drawer */
+.overlay {
+  position: fixed; inset: 0; z-index: 1000;
+  background: rgba(29, 33, 41, 0.45);
+  display: flex; align-items: center; justify-content: center; padding: 20px;
+  animation: fadeIn 0.18s var(--ease);
+}
+
+
+.modal {
+  background: var(--bg-surface); border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg); box-shadow: var(--shadow-pop);
+  padding: 28px; animation: popIn 0.2s var(--ease);
+}
+
+
+
+/* ============ Accounts page ============ */
+.accounts-page > * { max-width: var(--page-max); }
+
+
+.accounts-notice { margin-top: 16px; padding: 10px 12px; border-radius: var(--radius-md); background: var(--bg-subtle); color: var(--text-secondary); font-size: var(--fs-body); line-height: 1.5; }
+
+
+.accounts-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; margin-top: 18px; }
+
+
+.account-card { padding: 18px; display: flex; flex-direction: column; gap: 10px; }
+
+
+.account-card-head { display: flex; align-items: center; justify-content: space-between; }
+
+
+.account-card-name { font-size: var(--fs-h3); font-weight: var(--fw-semibold); }
+
+
+.account-card-note { color: var(--text-secondary); font-size: var(--fs-caption); line-height: 1.5; min-height: 30px; }
+
+
+.account-identity { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+
+
+.account-avatar { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; flex-shrink: 0; background: var(--bg-subtle,  #eee); }
+
+
+.account-avatar-fallback { display: flex; align-items: center; justify-content: center; font-size: var(--fs-h1); font-weight: var(--fw-semibold); color: var(--bg-surface); background: var(--accent-primary); }
+
+
+.account-nick { font-size: var(--fs-body); font-weight: var(--fw-semibold); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+
+.qr-img { width: 240px; height: 240px; object-fit: contain; background: var(--bg-surface); border-radius: var(--radius-md); }
+
+
+:root[data-theme='dark'] :is(.overlay, .drawer-overlay, .settings-overlay) { background: rgba(0, 0, 0, 0.6); }
+/* 登录成功态：居中、只留图标与一句话，不抢其它卡片 */
+.login-state-ok {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  color: var(--status-success-fg);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+  text-align: center;
+}
+
+/* 表单内的黄色提醒：可换行、与说明文字区分 */
+.form-warn {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--status-draft-bg);
+  color: var(--status-draft-fg);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-snug);
+}
+
+/* 经营账号（规划身份）：与平台登录卡片明确分区，避免把规划账号当成登录态。 */
+.accounts-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.planning-accounts {
+  margin: var(--space-3) 0 var(--space-5);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+}
+
+.planning-accounts-head { margin-bottom: var(--space-2); }
+.planning-accounts-title {
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+}
+.planning-accounts-note {
+  margin-top: 2px;
+  color: var(--text-muted);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-snug);
+}
+
+.planning-empty {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border: 1px dashed var(--border-default);
+  border-radius: var(--radius-sm);
+}
+.planning-empty p { color: var(--text-secondary); font-size: var(--fs-small); }
+
+.planning-account-list { list-style: none; border-top: 1px solid var(--border-default); }
+.planning-account-row {
+  display: grid;
+  grid-template-columns: minmax(160px, 1.4fr) minmax(150px, 1.2fr) 120px auto;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-1);
+  border-bottom: 1px solid var(--border-default);
+}
+.planning-account-identity { display: flex; align-items: baseline; gap: var(--space-2); min-width: 0; }
+.planning-account-name { font-size: var(--fs-small); font-weight: var(--fw-medium); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.planning-account-platform {
+  flex-shrink: 0;
+  padding: 0 var(--space-1);
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-size: var(--fs-caption);
+}
+.planning-account-project { color: var(--text-secondary); font-size: var(--fs-small); }
+.planning-account-id { margin-left: var(--space-1); color: var(--text-muted); font-size: var(--fs-caption); }
+.planning-account-series { color: var(--text-muted); font-size: var(--fs-caption); }
+.planning-accounts-msg { margin-top: var(--space-2); color: var(--status-success-fg); font-size: var(--fs-small); }
+
+@media (max-width: 900px) {
+  .planning-account-row { grid-template-columns: 1fr auto; row-gap: var(--space-1); }
+  .planning-account-project, .planning-account-series { grid-column: 1; }
+}
+
+@media (max-width: 640px) {
+  .planning-empty { flex-direction: column; align-items: flex-start; }
+}

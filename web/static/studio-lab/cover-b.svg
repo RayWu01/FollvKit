@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <rect width="1080" height="1920" fill="#F1EDE6"/>
+  <rect x="0" y="0" width="1080" height="260" fill="#D95D39"/>
+  <text x="540" y="168" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="62" fill="#FFFFFF" text-anchor="middle">租房避坑 · 噪声篇</text>
+  <rect x="110" y="420" width="860" height="860" rx="18" fill="#CBD8D5"/>
+  <path d="M170 1160 500 900 770 1030 990 830v400H170z" fill="#8FA09D"/>
+  <circle cx="820" cy="600" r="70" fill="#F4D8A8"/>
+  <text x="540" y="1460" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="86" fill="#1C1917" text-anchor="middle">先听 1 分钟</text>
+  <text x="540" y="1580" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="50" fill="#57534E" text-anchor="middle">三步听出房间噪声</text>
+  <text x="540" y="1770" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="40" fill="#8C857B" text-anchor="middle">封面候选 B · 演示生成</text>
+</svg>

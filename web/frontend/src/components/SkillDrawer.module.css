@@ -1,0 +1,110 @@
+/* SkillDrawer · 从 legacy.css 抽取，类名保持语义。 */
+
+
+
+.skill-detail-meta { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+
+
+
+.provider-block { padding: 12px 14px; border: 1px solid var(--border-default); border-radius: var(--radius-md); margin-bottom: 10px; background: var(--bg-surface); }
+
+
+
+.provider-block.configured { border-color: var(--status-success-bg); }
+
+
+
+.provider-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
+
+
+
+
+.skill-result {
+  margin-top: 14px; padding: 16px 18px;
+  background: var(--bg-subtle); border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg); font-size: var(--fs-body); line-height: 1.65;
+}
+
+
+
+.skill-result p { margin: 0 0 8px; }
+
+
+
+.skill-result p:last-child { margin-bottom: 0; }
+
+
+
+.skill-result pre { background: var(--bg-subtle); border-radius: var(--radius-md); padding: 14px 16px; margin: 10px 0; overflow-x: auto; font-size: var(--fs-body); }
+
+
+
+.skill-result code { background: var(--bg-subtle); padding: 2px 6px; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.9em; }
+
+
+
+.skill-result pre code { background: none; padding: 0; }
+
+
+
+.skill-result ul, .skill-result ol { margin: 8px 0; padding-left: 20px; }
+
+
+
+
+/* 技能详情原名 */
+.skill-detail-rawname { font-family: var(--font-mono); font-size: var(--fs-caption); color: var(--text-muted); margin-top: 3px; letter-spacing: 0; }
+/* Drawer 原语内的正文容器：抽屉自身已有 padding，这里只负责纵向节奏 */
+.drawer-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* 技能说明的 markdown 渲染：沿用全局 .prose 排版，这里只收窄行宽 */
+.skill-body-md {
+  font-size: var(--fs-small);
+  line-height: var(--lh-reading);
+  color: var(--text-secondary);
+  max-width: 62ch;
+}
+
+.load-error {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--status-danger-bg);
+  color: var(--status-danger-fg);
+  font-size: var(--fs-small);
+}
+
+/* RI-017 受管技能（不可执行）说明与使用说明 */
+.non-exec-note {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  font-size: var(--fs-small);
+  line-height: var(--lh-snug);
+  color: var(--text-secondary);
+}
+
+.non-exec-note > span:last-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.howto {
+  margin: 0;
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-body);
+  white-space: pre-wrap;
+  word-break: break-word;
+}

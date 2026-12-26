@@ -1,0 +1,19 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: var(--space-4) var(--space-5);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.body {
+  max-height: 250px;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  border-radius: var(--radius-sm);
+  outline: none;
+}
+.body:focus-visible { box-shadow: 0 0 0 2px var(--accent-soft); }

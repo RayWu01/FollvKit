@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#EBE6DE"/>
+  <rect x="120" y="150" width="660" height="760" rx="10" fill="#D8D2C6"/>
+  <rect x="160" y="190" width="580" height="680" fill="#AEB9B7"/>
+  <rect x="160" y="190" width="580" height="680" fill="none" stroke="#F5F2EC" stroke-width="20"/>
+  <rect x="450" y="190" width="16" height="680" fill="#F5F2EC"/>
+  <rect x="160" y="520" width="580" height="14" fill="#F5F2EC"/>
+  <path d="M240 740l80-70 70 55 90-85 110 110 70-55v145H240z" fill="#8FA09D"/>
+  <text x="450" y="1040" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="46" fill="#3C3A35" text-anchor="middle">关窗 · 余音多久消失</text>
+  <text x="450" y="1100" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="28" fill="#7A7367" text-anchor="middle">示例素材 · 非真实拍摄</text>
+</svg>

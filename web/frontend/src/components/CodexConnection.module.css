@@ -1,0 +1,45 @@
+/* CodexConnection · 从 legacy.css 抽取，类名保持语义。 */
+
+
+
+.settings-overlay .desc { color: var(--text-muted); font-size: var(--fs-caption); }
+
+
+
+.settings-overlay .settings-native-models { display: flex; gap: 9px; align-items: center; margin-bottom: 9px; }
+
+
+
+.settings-overlay .settings-native-models .settings-select-wrap { flex: 1; min-width: 0; }
+
+
+
+.settings-overlay .settings-native-models > .btn { flex-shrink: 0; }
+
+
+
+.settings-overlay .settings-field { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--border-default); }
+
+
+
+.settings-overlay .settings-field:last-of-type { border-bottom: none; }
+
+
+
+.settings-overlay .settings-field-label { padding-top: 8px; font-size: var(--fs-caption); font-weight: var(--fw-medium); color: var(--text-secondary); }
+
+
+
+.settings-overlay .settings-field-body { min-width: 0; max-width: 480px; }
+
+
+
+.settings-overlay .settings-field-body .desc { margin: 7px 0 0; line-height: 1.6; }
+
+
+
+.settings-overlay .settings-field-body input.mock { min-height: 34px; }
+
+
+
+.settings-overlay .la-head .desc { font-weight: var(--fw-regular); color: var(--text-muted); }

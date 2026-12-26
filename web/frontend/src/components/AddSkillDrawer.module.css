@@ -1,0 +1,427 @@
+/* RI-017 添加 Skill 抽屉：内部节奏与报告排版；不写页面宽度。 */
+
+.add-skill {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.input-step {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.text-input,
+.textarea {
+  width: 100%;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: var(--fs-small);
+  outline: none;
+  transition: border-color var(--t-fast);
+}
+
+.text-input {
+  height: 34px;
+}
+
+.textarea {
+  padding: var(--space-2) var(--space-3);
+  line-height: var(--lh-snug);
+  resize: vertical;
+  min-height: 90px;
+}
+
+.text-input:focus,
+.textarea:focus {
+  border-color: var(--accent-primary);
+}
+
+.text-input::placeholder,
+.textarea::placeholder {
+  color: var(--text-muted);
+}
+
+.muted {
+  margin: 0;
+  font-size: var(--fs-caption);
+  line-height: var(--lh-snug);
+  color: var(--text-muted);
+}
+
+.persona-note {
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-snug);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+.loading-box {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-6);
+  justify-content: center;
+  color: var(--text-secondary);
+  font-size: var(--fs-small);
+}
+
+.panel-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+}
+
+.confirm-box,
+.result-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.confirm-box {
+  padding: var(--space-4);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-md);
+  background: var(--accent-soft);
+}
+
+.confirm-text {
+  margin: 0;
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-primary);
+}
+
+.source-line {
+  margin: 0;
+  font-size: var(--fs-caption);
+  color: var(--text-secondary);
+  word-break: break-all;
+}
+
+.source-line code,
+.meta-source code,
+.finding-file {
+  font-family: var(--font-mono);
+  font-size: 0.95em;
+}
+
+.result-head {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.inline-note {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-snug);
+}
+
+.candidate-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.candidate-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-3);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+}
+
+.candidate-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.candidate-name {
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+}
+
+.candidate-desc {
+  margin: 0;
+  font-size: var(--fs-small);
+  line-height: var(--lh-snug);
+  color: var(--text-secondary);
+}
+
+.candidate-reason {
+  margin: 0;
+  font-size: var(--fs-caption);
+  color: var(--text-muted);
+}
+
+.candidate-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.candidate-hint {
+  font-size: var(--fs-caption);
+  color: var(--text-secondary);
+}
+
+.draft-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+}
+
+.inline-error {
+  font-size: var(--fs-caption);
+  color: var(--status-danger-fg);
+  line-height: var(--lh-snug);
+}
+
+.report {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.report-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+}
+
+.report-title-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.report-title {
+  margin: 0;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+}
+
+.meta-grid {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: var(--space-1) var(--space-3);
+  margin: 0;
+  font-size: var(--fs-small);
+  line-height: var(--lh-snug);
+}
+
+.meta-grid dt {
+  color: var(--text-muted);
+}
+
+.meta-grid dd {
+  margin: 0;
+  min-width: 0;
+  color: var(--text-primary);
+  word-break: break-all;
+}
+
+.meta-source {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.score {
+  font-size: var(--fs-caption);
+  color: var(--text-muted);
+}
+
+.verdict {
+  margin: 0;
+  font-size: var(--fs-small);
+  line-height: var(--lh-body);
+  color: var(--text-primary);
+}
+
+.plain-list {
+  margin: 0;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--fs-small);
+  line-height: var(--lh-snug);
+  color: var(--text-secondary);
+}
+
+.warn-box {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--status-draft-bg);
+  color: var(--status-draft-fg);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-snug);
+}
+
+.info-box {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--status-progress-bg);
+  color: var(--status-progress-fg);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-snug);
+}
+
+.howto {
+  margin: 0;
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-body);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.preview-details {
+  font-size: var(--fs-caption);
+  color: var(--text-secondary);
+}
+
+.preview-details summary {
+  cursor: pointer;
+  margin-bottom: var(--space-2);
+}
+
+.similar-list,
+.findings {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.similar-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  font-size: var(--fs-caption);
+  color: var(--text-secondary);
+}
+
+.risk-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.risk-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  font-size: var(--fs-caption);
+}
+
+.risk-label {
+  color: var(--text-secondary);
+}
+
+.findings {
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.finding-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-snug);
+}
+
+.finding-kind {
+  color: var(--text-muted);
+}
+
+.finding-file {
+  color: var(--text-secondary);
+}
+
+.finding-message {
+  flex-basis: 100%;
+  color: var(--text-secondary);
+}
+
+.install-section {
+  border-color: var(--border-strong);
+}
+
+.field-block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.success-panel {
+  padding: var(--space-4);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+}
+
+.saved-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}

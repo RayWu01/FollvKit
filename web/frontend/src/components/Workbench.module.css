@@ -1,0 +1,334 @@
+/* 工作台 · 单人运营的首屏
+   只强调一个当前动作和真正需要处理的异常；阶段行固定顺序，不随状态移动。 */
+
+.page {
+  background: var(--bg-app);
+}
+
+/* ---------- 页头 ---------- */
+.head {
+  align-items: flex-end;
+}
+.title {
+  font-size: var(--fs-h1);
+}
+.headActions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.date {
+  font-size: var(--fs-small);
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* ---------- 隔离样本提示 ---------- */
+.fixture {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-4);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--status-draft-bg);
+  border-radius: var(--radius-md);
+  background: var(--status-draft-bg);
+  color: var(--status-draft-fg);
+  font-size: var(--fs-small);
+}
+.fixtureMark {
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  background: var(--status-draft-fg);
+  color: var(--bg-surface);
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-semibold);
+  white-space: nowrap;
+}
+.fixtureText {
+  flex: 1;
+  min-width: 220px;
+  line-height: var(--lh-snug);
+}
+.fixtureExit {
+  color: var(--status-draft-fg);
+  font-size: var(--fs-caption);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------- 当前事项 ---------- */
+.scope {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-top: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-size: var(--fs-small);
+}
+.scope svg { color: var(--status-draft-fg); }
+
+/* ---------- 区块标题 ---------- */
+.sectionHead {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-2);
+}
+.sectionTitle {
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+}
+.sectionMeta {
+  font-size: var(--fs-caption);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- 五行 ---------- */
+.reviewList {
+  margin-top: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+}
+.reviewItem {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) 0;
+  border-bottom: 1px solid var(--border-default);
+}
+.reviewItem:last-of-type { border-bottom: 0; }
+.reviewMain { min-width: 0; }
+.reviewTitle {
+  font-size: var(--fs-small);
+  font-weight: var(--fw-medium);
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
+}
+.reviewFact {
+  margin-top: 1px;
+  font-size: var(--fs-caption);
+  color: var(--text-secondary);
+}
+.reviewMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.reviewLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: var(--fs-caption);
+  color: var(--accent-primary);
+  text-decoration: none;
+}
+.reviewLink:hover { text-decoration: underline; }
+.reviewNote {
+  margin-top: var(--space-2);
+  font-size: var(--fs-caption);
+  color: var(--text-muted);
+  line-height: var(--lh-snug);
+}
+
+/* ---------- 未来七天 ---------- */
+.dayName {
+  font-size: var(--fs-small);
+  font-weight: var(--fw-medium);
+  color: var(--text-primary);
+}
+.dayToday .dayName { color: var(--accent-primary); }
+.dayDate {
+  font-size: var(--fs-caption);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.dayBody {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+.dayGroup {
+  min-width: 0;
+}
+.dayGroupLine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+.dayTime {
+  flex: 0 0 auto;
+  font-size: var(--fs-caption);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+.dayTitle {
+  width: 100%;
+  min-width: 0;
+  margin-top: 2px;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  font-size: var(--fs-caption);
+  line-height: var(--lh-snug);
+  color: var(--text-primary);
+  cursor: pointer;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+.dayTitle:hover { color: var(--accent-primary); }
+.dayMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-1);
+  margin-top: 1px;
+  font-size: 11px;
+  color: var(--text-muted);
+}
+.dayActionLink {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent-primary);
+  font-size: 11px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.dayActionLink:hover { text-decoration: underline; }
+.dayEntries {
+  margin: var(--space-1) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.dayEntry {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 3px 0;
+  border-top: 1px dashed var(--border-default);
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+.dayEntryPlatform {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.dayEntryStatus {
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.groupToggle,
+.dayMore {
+  margin-top: 2px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent-primary);
+  font-size: 11px;
+  cursor: pointer;
+  text-align: left;
+}
+.weekEmpty {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  padding: var(--space-5) var(--space-4);
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: var(--fs-small);
+}
+.weekRange {
+  color: var(--text-muted);
+  font-size: var(--fs-caption);
+  font-variant-numeric: tabular-nums;
+}
+.weekEmptyLink {
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent-primary);
+  font-size: var(--fs-caption);
+  cursor: pointer;
+}
+
+/* ---------- 页脚 ---------- */
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  padding-block: var(--space-5);
+  border-block: 1px solid var(--border-default);
+  margin-bottom: var(--space-6);
+}
+.metrics > div { padding-inline: var(--space-5); border-left: 1px solid var(--border-default); }
+.metrics > div:first-child { padding-left: 0; border: 0; }
+.metrics span, .tag, .quiet, .taskBody p {
+  font-size: var(--fs-small);
+  color: var(--text-secondary);
+}
+.metrics strong {
+  display: inline-block;
+  font-size: var(--fs-h1);
+  margin: var(--space-2) var(--space-2) 0 0;
+  font-variant-numeric: tabular-nums;
+}
+.columns { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr); gap: var(--space-6); align-items: start; }
+.panel, .week {
+  background: var(--bg-surface);
+  padding: var(--space-5);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-default);
+}
+.recent { padding: var(--space-6) var(--space-5); }
+.queue { list-style: none; margin: var(--space-3) 0 0; padding: 0; }
+.task { border-top: 1px solid var(--border-default); padding-block: var(--space-4); }
+.task:last-child { padding-bottom: 0; }
+.taskLine { display: flex; align-items: center; gap: var(--space-3); }
+.taskLine > :last-child, .tag { flex-shrink: 0; }
+.taskBody { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.taskBody p { margin: var(--space-1) 0 0; }
+.taskBody strong { font-weight: var(--fw-medium); }
+.day { display: grid; grid-template-columns: 7.2em minmax(0,1fr); gap: var(--space-3); border-top: 1px solid var(--border-default); padding-block: var(--space-3); }
+.dayHead { display: flex; gap: var(--space-2); align-items: baseline; min-width: 0; }
+.dayName, .dayDate { white-space: nowrap; }
+.days { margin-bottom: var(--space-2); }
+@media (max-width: 1080px) {
+  .columns { grid-template-columns: 1fr; }
+  .metrics > div { padding-inline: var(--space-2); }
+  .metrics strong { display: block; }
+}
+@media (max-width: 650px) {
+  .metrics { grid-template-columns: repeat(3,1fr); row-gap: var(--space-4); }
+  .taskLine, .headActions, .sectionHead { flex-wrap: wrap; }
+  .taskBody { min-width: 55%; }
+  .day { grid-template-columns: minmax(0, 1fr); gap: var(--space-1); }
+}
+
+.urgent { display: block; color: var(--status-danger-fg); font-size: var(--fs-caption); }

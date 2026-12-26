@@ -1,0 +1,105 @@
+/* RemotionProject · 从 legacy.css 抽取，类名保持语义。 */
+
+
+
+
+.pill { display: inline-flex; align-items: center; gap: 6px; font-size: var(--fs-caption); padding: 2.5px 10px; border-radius: var(--radius-md); font-weight: var(--fw-medium); white-space: nowrap; flex: none; }
+
+
+
+.pill .dot { width: 8px; height: 8px; border-radius: 50%; }
+
+
+
+.pill.off { background: var(--bg-hover); color: var(--text-secondary); }
+
+
+
+.pill.off .dot { background: #c3c4c8; }
+
+
+
+.pill.fail { background: var(--status-danger-bg); color: var(--status-danger-fg); }
+
+
+
+.pill.fail .dot { background: var(--status-danger-fg); }
+
+
+
+.pill.sum { background: var(--accent-soft); color: var(--accent-primary); font-weight: var(--fw-semibold); }
+
+
+
+.env-error { margin: 0 0 12px; padding: 9px 12px; border: 1px solid var(--status-danger-bg); background: var(--status-danger-bg); color: var(--status-danger-fg); border-radius: var(--radius-md); font-size: var(--fs-caption); }
+
+
+
+.badge.pill { font-size: var(--fs-caption); padding: 2.5px 9px; border-radius: var(--radius-md); border: none; white-space: nowrap; flex: none; }
+
+
+
+.badge.pill .dot { width: 7px; height: 7px; border-radius: 50%; }
+
+
+
+
+/* ---- 环境安装面板（尚未迁移） ---- */
+/* Existing environment controls and tokens also style the selected project. */
+.st-env .remotion-project { margin: 14px 0; padding: 14px; border: 1px solid var(--border-default); border-radius: var(--radius-md); background: var(--bg-surface); }
+
+
+
+.st-env .remotion-top { display: flex; align-items: center; gap: 10px; }
+
+
+
+.st-env .remotion-top h4 { margin: 0; font-size: var(--fs-body); }
+
+
+
+.st-env .remotion-top p, .st-env .studio-note { margin: 4px 0 0; font-size: var(--fs-caption); color: var(--text-secondary); }
+
+
+
+.st-env .remotion-symbol { display: flex; color: var(--text-secondary); }
+
+
+
+.st-env .remotion-top .badge { margin-left: auto; }
+
+
+
+.st-env .project-path { display: block; margin-top: 10px; overflow-wrap: anywhere; font-size: var(--fs-caption); }
+
+
+
+.st-env .project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; }
+
+
+
+.st-env .project-actions small { font-size: var(--fs-caption); color: var(--text-secondary); }
+
+
+
+.st-env .project-picker { margin-top: 12px; }
+
+
+
+.st-env .project-picker label { font-size: var(--fs-caption); color: var(--text-secondary); }
+
+
+
+.st-env .project-picker > div { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0; }
+
+
+
+.st-env .project-picker input { flex: 1 1 220px; min-width: 0; padding: 7px 9px; border: 1px solid var(--border-default); border-radius: var(--radius-sm); background: var(--bg-surface); color: var(--text-primary); font: inherit; font-size: var(--fs-small); }
+
+
+
+.st-env .project-picker input:focus-visible { outline: 2px solid var(--accent-primary); outline-offset: 2px; }
+
+
+
+:root[data-theme='dark'] :is(.pill.fail, .env-error, .save-note.err, .card[data-state='fail'] .tile) { color: var(--status-danger-fg); }

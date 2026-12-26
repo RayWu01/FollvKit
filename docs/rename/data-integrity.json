@@ -1,0 +1,163 @@
+{
+  "content_projects": {
+    "old": [
+      "2026-12-07-<测试>",
+      "2026经济高频词-词元",
+      "content-a7758f68be9e",
+      "content-c480ec83dcfb",
+      "家族群转发核实3步",
+      "海外冲突视频核实",
+      "爸妈转的遗产新规",
+      "眼病视角二创",
+      "遗产新规家族群核实"
+    ],
+    "new": [
+      "2026-12-07-<测试>",
+      "2026经济高频词-词元",
+      "content-a7758f68be9e",
+      "content-c480ec83dcfb",
+      "家族群转发核实3步",
+      "海外冲突视频核实",
+      "爸妈转的遗产新规",
+      "眼病视角二创",
+      "遗产新规家族群核实"
+    ],
+    "same_set": true
+  },
+  "metadata_pairs": [
+    {
+      "project": "2026-12-07-<测试>",
+      "meta_equal": true,
+      "content_equal": true
+    },
+    {
+      "project": "2026经济高频词-词元",
+      "meta_equal": true,
+      "content_equal": true
+    },
+    {
+      "project": "content-a7758f68be9e",
+      "meta_equal": true,
+      "content_equal": true
+    },
+    {
+      "project": "content-c480ec83dcfb",
+      "meta_equal": true,
+      "content_equal": true
+    },
+    {
+      "project": "家族群转发核实3步",
+      "meta_equal": true,
+      "content_equal": true
+    },
+    {
+      "project": "海外冲突视频核实",
+      "meta_equal": true,
+      "content_equal": true
+    },
+    {
+      "project": "爸妈转的遗产新规",
+      "meta_equal": true,
+      "content_equal": true
+    },
+    {
+      "project": "眼病视角二创",
+      "meta_equal": true,
+      "content_equal": true
+    },
+    {
+      "project": "遗产新规家族群核实",
+      "meta_equal": true,
+      "content_equal": true
+    }
+  ],
+  "metadata_all_equal": true,
+  "inventory": {
+    "outputs": {
+      "old": {
+        "files": 1181,
+        "bytes": 262831709
+      },
+      "new": {
+        "files": 1181,
+        "bytes": 262731037
+      }
+    },
+    "output": {
+      "old": {
+        "files": 1,
+        "bytes": 811
+      },
+      "new": {
+        "files": 1,
+        "bytes": 811
+      }
+    },
+    "输出": {
+      "old": {
+        "files": 0,
+        "bytes": 0
+      },
+      "new": {
+        "files": 0,
+        "bytes": 0
+      }
+    },
+    "profiles": {
+      "old": {
+        "files": 19,
+        "bytes": 17743
+      },
+      "new": {
+        "files": 19,
+        "bytes": 17746
+      }
+    }
+  },
+  "env": {
+    "old_keys": 7,
+    "new_keys": 7,
+    "same_keyset": true,
+    "same_values": true,
+    "renamed_keys": [
+      "EASEL_PUBLISH_MODE",
+      "EASEL_CHAT_TRANSPORT"
+    ]
+  },
+  "ideas": {
+    "old_sha": "7c1013cb055bb2cd517d505c7e9dbaf05ad50478b5ce2e0937ab18fc1d7faa38",
+    "new_sha": "7c1013cb055bb2cd517d505c7e9dbaf05ad50478b5ce2e0937ab18fc1d7faa38"
+  },
+  "ideas_equal": true,
+  "sessions": {
+    "old": 340,
+    "new": 340
+  },
+  "skills_meta": {
+    "old": 102,
+    "new": 102
+  },
+  "browser_profiles": {
+    "old_dirs": [
+      "ChannelsProfile",
+      "DouyinProfile",
+      "JuejinProfile",
+      "KuaishouProfile",
+      "ToutiaoProfile",
+      "TwitterXProfile",
+      "XiaohongshuProfile",
+      "ZhihuProfile"
+    ],
+    "new_dirs": [
+      "ChannelsProfile",
+      "DouyinProfile",
+      "JuejinProfile",
+      "KuaishouProfile",
+      "ToutiaoProfile",
+      "TwitterXProfile",
+      "XiaohongshuProfile",
+      "ZhihuProfile"
+    ],
+    "same_dirs": true
+  }
+}

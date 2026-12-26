@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "updated": "2026-12-26",
+  "policy": "默认仅保留并启用 12 个高频精品内置 Skill；其余 111 个冗余内置 Skill 已于 2026-12-26 从 skills/builtin/ 物理删除，不再保留停用项。CLI、Web、目录估算和运行说明只展示这 12 个启用技能；需要额外能力时，通过「技能库 → 添加 Skill」导入受管技能（~/.follvkit/skills/）。",
+  "active_count": 12,
+  "disabled_count": 0,
+  "disabled": {},
+  "added": {
+    "last30days-cn": {
+      "source": "Jesseovo/last30days-skill-cn",
+      "version": "4.0.0-cn",
+      "license": "MIT"
+    },
+    "skill-compliance-review": {
+      "source": "JuneYaooo/self-media-compliance-review",
+      "license": "MIT"
+    },
+    "skill-viral-breakdown": {
+      "source": "FollvKit 自研（爆款拆解默认逻辑封装）",
+      "version": "1.0.0",
+      "license": "Apache-2.0",
+      "tags": [
+        "breakdown",
+        "viral-breakdown"
+      ],
+      "form": "内置默认爆款拆解 Skill"
+    }
+  }
+}

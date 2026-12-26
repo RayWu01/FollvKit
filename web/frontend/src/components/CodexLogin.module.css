@@ -1,0 +1,25 @@
+/* CodexLogin · 从 legacy.css 抽取，类名保持语义。 */
+
+
+
+.settings-overlay .desc { color: var(--text-muted); font-size: var(--fs-caption); }
+
+
+
+.settings-overlay .settings-native-models { display: flex; gap: 9px; align-items: center; margin-bottom: 9px; }
+
+
+
+.settings-overlay .settings-native-models .settings-select-wrap { flex: 1; min-width: 0; }
+
+
+
+.settings-overlay .settings-native-models > .btn { flex-shrink: 0; }
+
+
+
+.settings-overlay .settings-field-body .desc { margin: 7px 0 0; line-height: 1.6; }
+
+
+
+.settings-overlay .la-head .desc { font-weight: var(--fw-regular); color: var(--text-muted); }

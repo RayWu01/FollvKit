@@ -1,0 +1,132 @@
+/* ProfilePage · 从 legacy.css 抽取，类名保持语义。 */
+
+
+
+/* 页面滚动与 --page-top/gutter/bottom 留白统一由全局 .page-scroll 提供。 */
+
+
+.skills-page-head, .skills-body, .accounts-page > *, .gallery-head,
+.gallery-filters, .gallery-grid, .profile-page > *, .dash-hero, .dash-stats, .dash-grid {
+  max-width: var(--page-max);
+}
+
+
+.btn-back-ico { display: inline-flex; transform: rotate(180deg); }
+
+
+
+/* ============ Profile page ============ */
+.profile-page { width: 100%; }
+
+
+.profile-page > * { max-width: var(--page-max); }
+
+
+.profile-head { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 8px; }
+
+
+.profile-dim { margin-top: 16px; }
+
+
+.profile-dim-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+
+
+.profile-dim-title { font-size: var(--fs-h3); font-weight: var(--fw-semibold); display: flex; align-items: center; gap: 8px; }
+
+
+.profile-content { font-size: var(--fs-body); line-height: 1.7; }
+
+
+.profile-content h1, .profile-content h2, .profile-content h3 { margin: 18px 0 9px; font-weight: var(--fw-semibold); }
+
+
+.profile-content h1 { font-size: 1.4em; }
+
+
+.profile-content h2 { font-size: 1.2em; }
+
+
+.profile-content h3 { font-size: 1.08em; }
+
+
+.profile-content p { margin: 0 0 9px; }
+
+
+.profile-content ul, .profile-content ol { margin: 8px 0; padding-left: 20px; }
+
+
+.profile-content li { margin-bottom: 4px; }
+
+
+.profile-content code { background: var(--bg-subtle); padding: 2px 6px; border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 0.9em; }
+
+
+.profile-content blockquote { border-left: 3px solid var(--accent-primary); padding-left: 12px; margin: 8px 0; color: var(--text-secondary); }
+
+
+.profile-content table { border-collapse: collapse; margin: 8px 0; width: 100%; }
+
+
+.profile-content th, .profile-content td { border: 1px solid var(--border-default); padding: 6px 10px; text-align: left; }
+
+
+.profile-content th { background: var(--bg-subtle); }
+
+
+.profile-head > div:first-child { min-width: 0; }
+
+
+.profile-head .page-title { overflow-wrap: anywhere; }
+
+
+.profile-head > .btn { flex-shrink: 0; }
+
+
+.profile-mode-note { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 15px 18px; margin-top: 22px; border: 1px solid var(--border-default); border-radius: var(--radius-md); background: var(--bg-surface); color: var(--text-secondary); font-size: var(--fs-body); }
+
+
+.profile-mode-note > svg { flex-shrink: 0; color: var(--accent-primary); }
+
+
+.profile-mode-note small { display: block; margin-top: 4px; color: var(--text-muted); font-size: var(--fs-caption); }
+
+
+.profile-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+
+
+.profile-summary { display: flex; flex-direction: column; padding: 22px; }
+
+
+.profile-summary:hover { border-color: var(--border-strong); box-shadow: var(--shadow-pop); }
+
+
+.profile-summary-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 18px; }
+
+
+.profile-avatar { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: var(--radius-md); background: var(--accent-soft); color: var(--accent-primary); }
+
+
+.profile-summary h2 { font-size: var(--fs-h3); font-weight: var(--fw-semibold); line-height: 1.45; margin: 0 0 9px; overflow-wrap: anywhere; }
+
+
+.profile-summary-description { color: var(--text-secondary); font-size: var(--fs-body); line-height: 1.75; margin: 0 0 24px; overflow-wrap: anywhere; }
+
+
+.profile-summary-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 16px; border-top: 1px solid var(--border-default); }
+
+
+.profile-summary-actions .btn { flex: 1; }
+
+
+.profile-empty { min-height: 320px; }
+
+
+.profile-detail-nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 22px; }
+/* 页头右侧的操作按钮组 */
+.head-actions { display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap; }
+
+
+@media (max-width: 640px) {
+  .profile-grid { grid-template-columns: 1fr; }
+  .profile-summary { padding: 18px; }
+}

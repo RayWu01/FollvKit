@@ -1,0 +1,118 @@
+/* TrendsPage · 从 legacy.css 抽取，类名保持语义。 */
+
+
+
+/* ============ 热点雷达 ============ */
+.trend-platforms { margin: 14px 0 0; }
+
+
+.trend-source-controls { display: flex; gap: 6px; overflow-x: auto; padding: 5px 2px 9px; }
+
+
+/* 来源筛选 chip：全局 .chip 由 base.css 提供，这里只在本模块收窄排版 */
+.trend-source-controls > button {
+  flex: none;
+  white-space: nowrap;
+}
+
+
+.trend-grid { margin: 16px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 14px; align-items: start; }
+
+
+.trend-col { padding: 14px 6px 10px; }
+
+
+.trend-col .content-panel-body { max-height: 430px; }
+
+
+.trend-col-head { font-weight: var(--fw-semibold); font-size: var(--fs-body); padding: 0 12px 8px; display: flex; align-items: center; gap: 8px; }
+
+
+.trend-source-label { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+
+.trend-count { color: var(--text-muted); font-size: var(--fs-caption); font-weight: var(--fw-medium); flex-shrink: 0; }
+
+
+.trend-source-status { padding: 0 12px 8px; font-size: var(--fs-caption); color: var(--text-secondary); overflow-wrap: anywhere; }
+
+
+.trend-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+
+.trend-item { position: relative; display: flex; align-items: center; gap: 10px; padding: 7px 12px; border-radius: var(--radius-md); transition: background var(--t-fast); }
+
+
+.trend-item:hover, .trend-item:focus-within { background: var(--bg-hover); }
+
+
+.trend-rank { width: 20px; text-align: center; font-size: var(--fs-body); font-weight: var(--fw-semibold); color: var(--text-muted); flex-shrink: 0; }
+
+
+.trend-rank.top { color: var(--accent-primary); }
+
+
+.trend-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+
+
+.trend-title { font-size: var(--fs-body); color: var(--text-primary); text-decoration: none; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; cursor: pointer; }
+
+
+.trend-title:hover { color: var(--accent-primary); }
+
+
+.trend-hot { font-size: var(--fs-caption); color: var(--text-muted); }
+
+
+.trend-item-actions { position: absolute; right: 7px; top: 50%; transform: translateY(-50%); display: flex; gap: 6px; padding: 5px 5px 5px 18px; background: var(--bg-hover); opacity: 0; pointer-events: none; transition: opacity var(--t-fast); }
+
+
+.trend-item:hover .trend-item-actions, .trend-item:focus-within .trend-item-actions { opacity: 1; pointer-events: auto; }
+
+
+.trend-use, .trend-save { display: inline-flex; align-items: center; justify-content: center; padding: 5px; border-radius: var(--radius-md); border: 1px solid var(--border-default); background: var(--bg-surface); color: var(--text-muted); cursor: pointer; }
+
+
+.trend-use:hover, .trend-save:hover { color: var(--accent-primary); background: var(--accent-soft); border-color: transparent; }
+
+
+.trend-use:focus-visible, .trend-save:focus-visible { outline: 2px solid var(--accent-primary); outline-offset: 2px; }
+
+
+.trend-empty { color: var(--text-muted); font-size: var(--fs-body); padding: 10px 12px; }
+/* 实验版入口：页脚一行小字，不抢原版的位置。 */
+.trend-lab-entry {
+  margin: 22px 0 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.trend-lab-link {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: var(--text-secondary);
+  font-size: var(--fs-small);
+  cursor: pointer;
+}
+.trend-lab-link:hover { color: var(--accent-primary); }
+
+.trend-lab-note { color: var(--text-tertiary); font-size: var(--fs-caption); }
+
+
+/* 触屏/窄屏没有 hover：收藏与做成内容按钮常显，避免只能看到标题点不到操作。 */
+@media (hover: none), (max-width: 640px) {
+  .trend-item-actions {
+    position: static;
+    transform: none;
+    opacity: 1;
+    pointer-events: auto;
+    flex-shrink: 0;
+    padding: 0;
+    background: transparent;
+  }
+}

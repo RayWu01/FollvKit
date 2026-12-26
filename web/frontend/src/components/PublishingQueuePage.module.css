@@ -1,0 +1,292 @@
+/* 发布中心 = 执行队列。编辑能力已搬回内容编辑页，这里只保留执行所需的样式。
+   所有颜色 / 字号 / 间距 / 圆角取自 styles/tokens.css；不写死像素色值与字号。 */
+
+/* 页面宽度、居中、页面留白由全局 page-scroll / page-canvas 负责（见 docs/layout-spec.md），
+   这里只写本页内部的节奏——不写页宽、不写居中、不写 padding-left/right。 */
+.queue-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+.queue-page > * { min-width: 0; }
+
+.notice-error {
+  margin-bottom: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--status-danger-bg);
+  color: var(--status-danger-fg);
+  font-size: var(--fs-small);
+}
+.noticeInfo {
+  margin-bottom: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--status-progress-bg);
+  color: var(--status-progress-fg);
+  font-size: var(--fs-small);
+  line-height: var(--lh-snug);
+}
+
+/* ---------- 短信验证 ---------- */
+.smsCard { margin-bottom: var(--space-3); }
+.smsHead { display: flex; align-items: center; gap: var(--space-2); color: var(--status-draft-fg); }
+.smsHead b { font-size: var(--fs-body); font-weight: var(--fw-semibold); }
+.smsMessage {
+  margin: var(--space-2) 0;
+  font-size: var(--fs-small);
+  line-height: var(--lh-snug);
+  color: var(--text-secondary);
+}
+.smsForm { display: flex; align-items: center; gap: var(--space-2); flex-wrap: wrap; }
+.input {
+  flex: 1 1 160px;
+  max-width: 200px;
+  height: 34px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: var(--fs-body);
+  font-variant-numeric: tabular-nums;
+  outline: none;
+  transition: border-color var(--t-fast);
+}
+.input:focus { border-color: var(--accent-primary); }
+.input::placeholder { color: var(--text-muted); }
+
+/* ---------- 排期 / 账号总览 ---------- */
+.overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+.overviewCard { min-width: 0; }
+.overviewTitle {
+  font-size: var(--fs-small);
+  font-weight: var(--fw-semibold);
+  color: var(--text-secondary);
+  margin-bottom: var(--space-3);
+}
+.overviewNote {
+  margin-top: var(--space-2);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-snug);
+  color: var(--text-muted);
+}
+
+/* 排期数字：等宽，避免变化时抖动 */
+.stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-2); margin: 0; }
+.stats > div { display: grid; gap: 2px; }
+.stats dt { font-size: var(--fs-caption); color: var(--text-muted); }
+.stats dd {
+  margin: 0;
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+  line-height: var(--lh-tight);
+}
+.stats .statOn { color: var(--accent-primary); }
+.stats .statBad { color: var(--status-danger-fg); }
+
+.accounts { list-style: none; display: grid; gap: var(--space-2); }
+.account { display: flex; align-items: center; gap: var(--space-2); min-width: 0; flex-wrap: wrap; }
+.accountName { font-size: var(--fs-small); color: var(--text-primary); }
+.accountAction { height: 24px; padding: 0 var(--space-2); }
+
+/* ---------- 工具条 ---------- */
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-3);
+}
+.tabs { display: flex; align-items: center; gap: var(--space-1); }
+.tab, .tabOn {
+  height: 28px;
+  padding: 0 var(--space-3);
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: var(--fs-small);
+  cursor: pointer;
+  transition: background-color var(--t-fast), color var(--t-fast);
+}
+.tab:hover { background: var(--bg-hover); color: var(--text-primary); }
+.tabOn { background: var(--accent-soft); color: var(--accent-primary); font-weight: var(--fw-medium); }
+
+.selectAll { display: inline-flex; align-items: center; gap: var(--space-2); font-size: var(--fs-small); color: var(--text-secondary); cursor: pointer; }
+.selectAll input { accent-color: var(--accent-primary); cursor: pointer; }
+
+/* ---------- 队列列表：封面 + 主信息 + 右侧操作，与内容页同一骨架 ---------- */
+.listCard { overflow: hidden; }
+.rows { list-style: none; }
+.row {
+  display: grid;
+  grid-template-columns: 28px 40px minmax(0, 1fr) 92px minmax(0, 240px);
+  align-items: center;
+  gap: var(--space-3);
+  min-height: 76px;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--border-default);
+  transition: background-color var(--t-fast);
+  /* 整行可点开详情：给出手型指针，否则用户不知道这里能点 */
+  cursor: pointer;
+}
+.row:focus-visible { outline: 2px solid var(--accent-primary); outline-offset: -2px; }
+.row:last-child { border-bottom: 0; }
+.row:hover { background: var(--bg-hover); }
+
+.colSelect { display: flex; align-items: center; justify-content: center; }
+.colSelect input { accent-color: var(--accent-primary); cursor: pointer; }
+
+.colCover {
+  position: relative;
+  display: block;
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--bg-subtle);
+}
+/* 有封面时去掉虚线框：真图自己带边界，再套虚线会显得脏 */
+.colCover:has(.cover) { border: 1px solid var(--border-default); }
+.cover {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.coverEmpty {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border: 1px dashed var(--border-strong);
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+}
+
+.colMain { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.rowTitle {
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.rowExcerpt {
+  font-size: var(--fs-caption);
+  color: var(--text-secondary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.rowTags { display: flex; align-items: center; gap: var(--space-1); flex-wrap: wrap; }
+.tag {
+  display: inline-flex;
+  align-items: center;
+  height: 18px;
+  padding: 0 var(--space-1);
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-size: var(--fs-caption);
+  white-space: nowrap;
+}
+.rowMeta {
+  font-size: var(--fs-caption);
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.rowOk, .rowFail {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--fs-caption);
+}
+.rowOk { color: var(--status-success-fg); }
+.rowFail { color: var(--status-danger-fg); }
+
+.colTime {
+  font-size: var(--fs-caption);
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  text-align: right;
+}
+.colActions { display: flex; align-items: center; justify-content: flex-end; gap: var(--space-1); flex-wrap: wrap; }
+
+/* 外链按钮：视觉上等同 secondary 按钮，但语义必须是 <a>（能中键新开） */
+.linkBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  height: 28px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-size: var(--fs-small);
+  font-weight: var(--fw-medium);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color var(--t-fast), border-color var(--t-fast);
+}
+.linkBtn:hover { background: var(--bg-hover); color: var(--text-primary); }
+.linkBtn svg { color: var(--text-muted); }
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1100px) {
+  .row { grid-template-columns: 28px 40px minmax(0, 1fr) minmax(0, 220px); }
+  .colTime { display: none; }
+}
+@media (max-width: 900px) {
+  .overview { grid-template-columns: minmax(0, 1fr); }
+  .row { grid-template-columns: 24px minmax(0, 1fr); align-items: flex-start; gap: var(--space-2); }
+  .colCover, .colTime { display: none; }
+  .colActions { grid-column: 2; justify-content: flex-start; }
+}
+
+/* 操作反馈：底部居中的轻提示，不打断操作 */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: var(--space-6);
+  transform: translateX(-50%);
+  z-index: var(--z-toast);
+  max-width: min(520px, calc(100vw - var(--space-8)));
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-sm);
+  background: var(--text-primary);
+  color: var(--bg-surface);
+  font-size: var(--fs-small);
+  box-shadow: var(--shadow-pop);
+  animation: popIn 0.18s var(--ease);
+}
+
+/* 已移出档位里的原因标签：灰、限宽、悬停看全文 */
+.excludedReason {
+  max-width: 160px;
+  font-size: var(--fs-caption);
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

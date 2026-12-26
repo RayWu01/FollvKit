@@ -1,0 +1,141 @@
+/* CalendarPage · 从 legacy.css 抽取，类名保持语义。 */
+
+
+
+/* Modal / drawer */
+.overlay {
+  position: fixed; inset: 0; z-index: 1000;
+  background: rgba(29, 33, 41, 0.45);
+  display: flex; align-items: center; justify-content: center; padding: 20px;
+  animation: fadeIn 0.18s var(--ease);
+}
+
+
+.modal {
+  background: var(--bg-surface); border: 1px solid var(--border-default);
+  border-radius: var(--radius-lg); box-shadow: var(--shadow-pop);
+  padding: 28px; animation: popIn 0.2s var(--ease);
+}
+
+
+.icon-btn {
+  background: none; border: none; color: var(--text-secondary);
+  font-size: var(--fs-h1); cursor: pointer; line-height: 1; padding: 2px 6px; border-radius: var(--radius-md);
+  transition: all var(--t-fast);
+}
+
+
+.icon-btn:hover { color: var(--text-primary); background: var(--bg-hover); }
+
+
+
+/* ============ 内容日历 ============ */
+.cal-nav { display: flex; align-items: center; gap: 8px; }
+
+
+.cal-month { font-weight: var(--fw-semibold); font-size: var(--fs-body); min-width: 120px; text-align: center; }
+
+
+.cal-grid-head { margin: 18px 0 6px; display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; }
+
+
+.cal-wd { text-align: center; font-size: var(--fs-caption); color: var(--text-muted); font-weight: var(--fw-semibold); }
+
+
+.cal-grid { margin: 0; display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; }
+
+
+.cal-cell { height: 132px; background: var(--bg-surface); border: 1px solid var(--border-default); border-radius: var(--radius-lg); padding: 6px 7px; cursor: pointer; transition: all var(--t-fast); display: flex; flex-direction: column; gap: 4px; overflow: hidden; }
+
+
+.cal-cell:hover { border-color: var(--border-strong); box-shadow: var(--shadow-card); }
+
+
+.cal-cell.dim { opacity: 0.4; }
+
+
+.cal-cell.today { border-color: var(--accent-primary); box-shadow: var(--shadow-card); }
+
+
+.cal-daynum { font-size: var(--fs-caption); color: var(--text-secondary); font-weight: var(--fw-semibold); }
+
+
+.cal-cell.today .cal-daynum { color: var(--accent-primary); }
+
+
+.cal-events { display: flex; flex-direction: column; gap: 3px; overflow: hidden; }
+
+
+.cal-event { display: flex; align-items: center; gap: 5px; font-size: var(--fs-caption); padding: 2px 6px; border-radius: var(--radius-sm); background: color-mix(in srgb, var(--ev) 13%, transparent); cursor: pointer; }
+
+
+.cal-event-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--ev); flex-shrink: 0; }
+
+
+.cal-event-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text-primary); }
+
+
+
+/* 内容日历：平台活动 / 图例 / 来源 / 规划建议 */
+.cal-event.is-event { background: color-mix(in srgb, var(--ev) 18%, transparent); font-weight: var(--fw-semibold); }
+
+
+.cal-event.is-event .cal-event-dot { border-radius: var(--radius-sm); width: 7px; height: 7px; }
+
+
+.cal-legend { margin: 0 0 4px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; font-size: var(--fs-caption); color: var(--text-muted); }
+
+
+.cal-legend-item { display: inline-flex; align-items: center; gap: 5px; }
+
+
+.cal-legend-swatch { width: 9px; height: 9px; border-radius: 50%; background: var(--sw); flex-shrink: 0; }
+
+
+.cal-legend-swatch.sq { border-radius: var(--radius-sm); }
+
+
+.cal-legend-filter { margin-left: auto; display: inline-flex; gap: 6px; }
+
+
+.cal-src { font-size: var(--fs-caption); color: var(--text-muted); margin-left: 3px; }
+
+
+.cal-suggest { margin: 0 0 12px; background: color-mix(in srgb, var(--layer-attribute) 8%, var(--bg-surface)); border: 1px solid color-mix(in srgb, var(--layer-attribute) 25%, var(--border-default)); border-radius: var(--radius-lg); padding: 10px 14px; font-size: var(--fs-body); }
+
+
+.cal-suggest-head { display: flex; justify-content: space-between; align-items: center; font-weight: var(--fw-semibold); color: var(--text-primary); }
+
+
+.cal-suggest ul { margin: 6px 0 0; padding-left: 18px; }
+
+
+.cal-suggest li { margin: 2px 0; color: var(--text-secondary); }
+
+
+
+/* 内容日历：折叠「+N 更多」+ 当天详情列表 */
+.cal-more { align-self: flex-start; margin-top: 1px; padding: 1px 7px; font-size: var(--fs-caption); font-weight: var(--fw-semibold);
+  color: var(--text-secondary); background: var(--bg-hover); border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm); cursor: pointer; transition: all var(--t-fast); }
+
+
+.cal-more:hover { color: var(--text-primary); border-color: var(--border-strong); background: var(--accent-soft); }
+
+
+.cal-dayview-list { display: flex; flex-direction: column; gap: 6px; max-height: 56vh; overflow-y: auto; }
+
+
+.cal-dayview-list .cal-event { font-size: var(--fs-body); padding: 7px 10px; }
+
+
+.settings-overlay .cell-text.dim { opacity: .5; font-style: italic; }
+
+
+:root[data-theme='dark'] :is(.overlay, .drawer-overlay, .settings-overlay) { background: rgba(0, 0, 0, 0.6); }.cal-event-time { font-weight: 600; font-variant-numeric: tabular-nums; }
+.cal-peek {
+  margin-left: 4px; border: 0; background: none; padding: 0 2px;
+  font: inherit; font-size: 9.5px; color: var(--accent-primary);
+  cursor: pointer; text-decoration: underline;
+}
+.cal-peek:hover { color: var(--accent-hover); }

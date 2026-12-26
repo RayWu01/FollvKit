@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#E4DFD6"/>
+  <path d="M0 1000 450 640 900 1000v200H0z" fill="#D2CCBF"/>
+  <path d="M340 1200V800l110-80 110 80v400z" fill="#B9B2A4"/>
+  <rect x="358" y="930" width="184" height="270" rx="6" fill="#6F7D79"/>
+  <rect x="372" y="946" width="156" height="238" fill="#93A19C"/>
+  <circle cx="500" cy="1060" r="7" fill="#E9E4DB"/>
+  <rect x="70" y="340" width="120" height="270" rx="6" fill="#C8C1B4"/>
+  <rect x="710" y="340" width="120" height="270" rx="6" fill="#C8C1B4"/>
+  <text x="450" y="1070" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="44" fill="#F5F2EC" text-anchor="middle">电梯井 · 听低频</text>
+  <text x="450" y="1140" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="28" fill="#E9E4DB" text-anchor="middle">替换素材 · 示例</text>
+</svg>

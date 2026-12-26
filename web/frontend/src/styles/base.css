@@ -1,0 +1,398 @@
+/* ==========================================================================
+   基础层：reset、排版基线、滚动条、焦点环、少量跨页仍保留的共享类。
+   组件样式一律走各自 *.module.css；这里只放真正的全局约定。
+   ========================================================================== */
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root { height: 100%; width: 100%; }
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--text-primary);
+  background: var(--bg-app);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* 表单控件默认不继承字体，统一收进中文栈 */
+button, input, select, textarea, optgroup {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+
+a { color: var(--accent-primary); text-decoration: none; }
+a:hover { color: var(--accent-hover); }
+
+h1, h2, h3, h4 { font-weight: var(--fw-semibold); line-height: var(--lh-tight); color: var(--text-primary); }
+
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+/* 数字统一等宽，表格与统计不跳动 */
+.tabular { font-variant-numeric: tabular-nums; }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--text-muted) 32%, transparent);
+  border-radius: var(--radius-pill);
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-thumb:hover { background: color-mix(in srgb, var(--text-muted) 55%, transparent); background-clip: content-box; }
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes popIn { from { opacity: 0; transform: translateY(4px) scale(0.99); } to { opacity: 1; transform: none; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes slideInRight { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* 应用骨架：侧栏 + 主内容 */
+.appShell { display: flex; height: 100%; width: 100%; background: var(--bg-app); }
+.appMain { flex: 1; min-width: 0; display: flex; flex-direction: column; height: 100%; overflow: hidden; }
+
+/* 页面滚动容器（各页面模块内部大多自带，保留给未迁移页面） */
+.pageScroll {
+  height: 100%;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--page-top) var(--page-gutter) var(--page-bottom);
+  scrollbar-gutter: stable;
+}
+
+/* ==========================================================================
+   跨页共享类（MIGRATION.md 的 KEEP_GLOBAL）
+   这些是页面骨架与状态提示，被多个页面用 cx() 直接引用，不绑定单一组件，
+   因此留在全局层；组件私有的视觉（卡片内部、列表行等）一律进各自 module。
+   ========================================================================== */
+
+/* ---- 页面骨架 ---- */
+.page-scroll {
+  height: 100%;
+  min-height: 0;
+  overflow-y: auto;
+  padding: var(--page-top) var(--page-gutter) var(--page-bottom);
+  scrollbar-gutter: stable;
+}
+
+.page-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  max-width: none;
+  margin: 0 0 var(--space-5);
+}
+
+.page-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--fs-h1);
+  font-weight: var(--fw-semibold);
+  line-height: var(--lh-tight);
+  color: var(--text-primary);
+}
+.page-title svg { color: var(--accent-primary); }
+
+.page-subtitle {
+  margin-top: var(--space-1);
+  max-width: 70ch;
+  font-size: var(--fs-small);
+  line-height: var(--lh-snug);
+  color: var(--text-secondary);
+}
+
+/* 页头右侧操作区：按钮之间必须有间距，否则两颗按钮会贴成一颗。
+   此前这里没有任何声明，.page-head-actions 退化成 display:block，全站页头按钮
+   都是 0 间距（1440 实测）。这里补成横向排列，窄屏自动换行。 */
+.page-head-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+/* ---- 页面宽度 --------------------------------------------------------------
+   页面根加 page-canvas，所有页面共用 --page-max 一档并居中：
+   屏幕够宽时左右留白自动对称，屏幕不够宽时退化成铺满。
+   注意：这段必须排在 .page-head 之后——两者权重相同，靠源码顺序决定胜负。 */
+/* 单档 1360 + 居中。width:100% 不能省：页面根若是 flex 容器，auto 外边距会让子项退化成内容宽度。
+   margin-inline 用 !important 保护：页面模块里大量 `margin: 14px 0 0` 简写会把左右外边距写回 0，
+   一写就偏左——这类简写是历史写法，不逐个改写，只在这里兜住。 */
+.page-canvas > * {
+  width: 100%;
+  max-width: var(--page-max);
+  margin-inline: auto !important;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: var(--space-6) 0 var(--space-3);
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-semibold);
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+}
+.section-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border-default);
+}
+.section-title .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+.section-ic { display: inline-flex; align-items: center; flex-shrink: 0; }
+
+/* ---- 加载态 ---- */
+.loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-8);
+  color: var(--text-secondary);
+  font-size: var(--fs-small);
+}
+.spinner {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  border: 2px solid var(--border-default);
+  border-top-color: var(--accent-primary);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+/* ---- 空状态 ---- */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-10) var(--space-6);
+  color: var(--text-secondary);
+  text-align: center;
+}
+.empty-state .empty-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: var(--space-1);
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  color: var(--text-muted);
+}
+.empty-state h3 { color: var(--text-primary); font-size: var(--fs-h3); font-weight: var(--fw-medium); }
+.empty-state p { max-width: 36ch; font-size: var(--fs-small); line-height: var(--lh-snug); }
+
+/* ---- 错误提示条 ---- */
+.notice-error {
+  max-width: none;
+  margin: 0 0 var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--status-danger-bg);
+  color: var(--status-danger-fg);
+  font-size: var(--fs-small);
+}
+
+/* ---- 按钮（KEEP_GLOBAL：未迁到 Button 原语的旧页面仍引用） ----
+   新代码一律用 components/ui/Button；这里只保证既有页面不裸奔。 */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  height: 34px;
+  padding: 0 var(--space-4);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-medium);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--t-fast), border-color var(--t-fast), color var(--t-fast);
+}
+.btn:hover:not(:disabled) { background: var(--bg-hover); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.btn-primary {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: var(--text-on-accent);
+}
+.btn-primary:hover:not(:disabled) { background: var(--accent-hover); border-color: var(--accent-hover); }
+
+.btn-ghost { background: transparent; border-color: transparent; color: var(--text-secondary); }
+.btn-ghost:hover:not(:disabled) { background: var(--bg-hover); color: var(--text-primary); }
+
+.btn-danger { background: var(--bg-surface); border-color: var(--border-strong); color: var(--status-danger-fg); }
+.btn-danger:hover:not(:disabled) { background: var(--status-danger-bg); border-color: var(--status-danger-fg); }
+
+.btn-sm { height: 28px; padding: 0 var(--space-3); font-size: var(--fs-small); }
+.btn-block { width: 100%; }
+
+/* ---- 徽章（KEEP_GLOBAL） ---- */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  height: 22px;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-sm);
+  background: var(--status-neutral-bg);
+  color: var(--status-neutral-fg);
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-medium);
+  line-height: 1;
+  white-space: nowrap;
+}
+.badge-ok { background: var(--status-success-bg); color: var(--status-success-fg); }
+.badge-warn { background: var(--status-draft-bg); color: var(--status-draft-fg); }
+.badge-accent { background: var(--accent-soft); color: var(--accent-primary); }
+
+/* ---- 筛选 chip（KEEP_GLOBAL） ---- */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  height: 28px;
+  padding: 0 var(--space-3);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-pill);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: var(--fs-small);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--t-fast), border-color var(--t-fast), color var(--t-fast);
+}
+.chip:hover { border-color: var(--border-strong); color: var(--text-primary); }
+.chip.active {
+  background: var(--accent-soft);
+  border-color: var(--accent-border);
+  color: var(--accent-primary);
+  font-weight: var(--fw-medium);
+}
+
+/* ---- 卡片（KEEP_GLOBAL） ---- */
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+.card-hover { cursor: pointer; transition: border-color var(--t-fast), box-shadow var(--t-fast); }
+.card-hover:hover { border-color: var(--border-strong); box-shadow: var(--shadow-pop); }
+
+/* ---- 面板（KEEP_GLOBAL） ---- */
+.panel {
+  padding: var(--space-4);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+}
+.panel-title {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+}
+
+/* ---- 表单字段（未迁到 TextField 原语的旧页面仍引用） ---- */
+.field {
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: var(--fs-body);
+  line-height: var(--lh-snug);
+  outline: none;
+  transition: border-color var(--t-fast);
+}
+.field:focus { border-color: var(--accent-primary); }
+.field::placeholder { color: var(--text-muted); }
+textarea.field { resize: vertical; min-height: 90px; }
+
+.field-label {
+  display: block;
+  margin: var(--space-3) 0 var(--space-1);
+  font-size: var(--fs-caption);
+  color: var(--text-secondary);
+}
+
+/* markdown 渲染区（消息气泡、技能说明、画像正文共用） */
+.prose { font-size: var(--fs-body); line-height: var(--lh-reading); color: var(--text-primary); }
+.prose > * + * { margin-top: 1em; }
+.prose h1 { font-size: 1.45em; margin-top: 1.6em; }
+.prose h2 { font-size: 1.25em; margin-top: 1.5em; }
+.prose h3 { font-size: 1.08em; margin-top: 1.4em; }
+.prose ul, .prose ol { padding-left: 1.4em; }
+.prose li + li { margin-top: 0.35em; }
+.prose a { color: var(--accent-primary); }
+.prose blockquote {
+  border-left: 2px solid var(--accent-border);
+  padding-left: var(--space-3);
+  color: var(--text-secondary);
+}
+.prose code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  padding: 0.15em 0.4em;
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+}
+.prose pre {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  overflow-x: auto;
+  font-size: var(--fs-small);
+}
+.prose pre code { background: none; padding: 0; }
+.prose table { border-collapse: collapse; width: 100%; font-size: var(--fs-small); }
+.prose th, .prose td {
+  border: 1px solid var(--border-default);
+  padding: var(--space-2) var(--space-3);
+  text-align: left;
+}
+.prose th { background: var(--bg-subtle); font-weight: var(--fw-medium); }
+.prose img { max-width: 100%; height: auto; border-radius: var(--radius-sm); }

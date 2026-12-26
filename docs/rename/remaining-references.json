@@ -1,0 +1,1141 @@
+{
+  "generated_at": "2026-12-09",
+  "scope": "Rilooo 生产根内，排除 .git/.venv/node_modules/.playwright/__pycache__/.pytest_cache",
+  "legacy_pattern": "easel (case-insensitive)",
+  "allowed_exception_categories": [
+    "legal-attribution",
+    "history",
+    "user-content",
+    "migration-tool",
+    "migration-test",
+    "migration-record",
+    "upstream-attribution",
+    "migration-policy-doc",
+    "false-positive",
+    "migration-tool-build"
+  ],
+  "brand_display_or_runtime_hits": [],
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "category": "migration-policy-doc",
+      "reason": "开发约定中用于说明旧名例外与禁止回退的规则",
+      "occurrences": 4,
+      "lines": [
+        9,
+        44,
+        54,
+        68
+      ]
+    },
+    {
+      "path": "CHANGELOG.md",
+      "category": "history",
+      "reason": "版本历史，保留旧名作为历史记录",
+      "occurrences": 12,
+      "lines": [
+        3,
+        9,
+        28,
+        48,
+        58,
+        69,
+        77,
+        93,
+        110,
+        113,
+        117,
+        130
+      ]
+    },
+    {
+      "path": "PROJECT_IDENTITY.md",
+      "category": "migration-policy-doc",
+      "reason": "开发约定中用于说明旧名例外与禁止回退的规则",
+      "occurrences": 3,
+      "lines": [
+        14,
+        53,
+        58
+      ]
+    },
+    {
+      "path": "README.md",
+      "category": "upstream-attribution",
+      "reason": "上游来源声明与历史素材说明中的旧名，属于保留的版权来源",
+      "occurrences": 2,
+      "lines": [
+        34,
+        418
+      ]
+    },
+    {
+      "path": "README_EN.md",
+      "category": "upstream-attribution",
+      "reason": "上游来源声明与历史素材说明中的旧名，属于保留的版权来源",
+      "occurrences": 1,
+      "lines": [
+        361
+      ]
+    },
+    {
+      "path": "README_JA.md",
+      "category": "upstream-attribution",
+      "reason": "上游来源声明与历史素材说明中的旧名，属于保留的版权来源",
+      "occurrences": 1,
+      "lines": [
+        361
+      ]
+    },
+    {
+      "path": "docs/ACKNOWLEDGMENTS.md",
+      "category": "legal-attribution",
+      "reason": "上游来源、版权与第三方致谢",
+      "occurrences": 2,
+      "lines": [
+        34,
+        61
+      ]
+    },
+    {
+      "path": "docs/UPSTREAM-NOTICES.md",
+      "category": "legal-attribution",
+      "reason": "上游来源、版权与第三方致谢",
+      "occurrences": 5,
+      "lines": [
+        9,
+        10,
+        22,
+        27,
+        44
+      ]
+    },
+    {
+      "path": "docs/history/Easel-安全加固说明.md",
+      "category": "history",
+      "reason": "不可篡改的历史评审/审计/计划记录，保留原品牌名作为历史证据",
+      "occurrences": 17,
+      "lines": [
+        1,
+        3,
+        6,
+        12,
+        13,
+        14,
+        15,
+        21,
+        23,
+        31,
+        38,
+        40,
+        42,
+        45,
+        63,
+        64,
+        68
+      ],
+      "absolute_path_lines": [
+        6
+      ]
+    },
+    {
+      "path": "docs/history/Easel-技能库优化报告.md",
+      "category": "history",
+      "reason": "不可篡改的历史评审/审计/计划记录，保留原品牌名作为历史证据",
+      "occurrences": 15,
+      "lines": [
+        1,
+        4,
+        81,
+        89,
+        90,
+        91,
+        92,
+        122,
+        123,
+        152,
+        196,
+        204,
+        216,
+        227,
+        242
+      ],
+      "absolute_path_lines": [
+        4,
+        216,
+        227
+      ]
+    },
+    {
+      "path": "docs/rename/Rilooo-改名验收报告.md",
+      "category": "migration-record",
+      "reason": "一次性迁移记录、验收证据或恢复文档，旧名是迁移说明的一部分",
+      "occurrences": 33,
+      "lines": [
+        14,
+        17,
+        35,
+        43,
+        44,
+        45,
+        48,
+        49,
+        58,
+        59,
+        62,
+        64,
+        66,
+        71,
+        72,
+        73,
+        74,
+        76,
+        90,
+        95,
+        96,
+        117,
+        129,
+        133,
+        136,
+        146,
+        147,
+        157,
+        191,
+        193,
+        227,
+        231,
+        237
+      ]
+    },
+    {
+      "path": "docs/rename/Rilooo-项目改名执行指南.md",
+      "category": "migration-record",
+      "reason": "一次性迁移记录、验收证据或恢复文档，旧名是迁移说明的一部分",
+      "occurrences": 15,
+      "lines": [
+        39,
+        43,
+        45,
+        49,
+        50,
+        75,
+        78,
+        85,
+        91,
+        101,
+        105,
+        114,
+        116,
+        121,
+        145
+      ],
+      "absolute_path_lines": [
+        43,
+        75
+      ]
+    },
+    {
+      "path": "docs/rename/browser-acceptance-v2.json",
+      "category": "migration-record",
+      "reason": "一次性迁移记录、验收证据或恢复文档，旧名是迁移说明的一部分",
+      "occurrences": 1,
+      "lines": [
+        94
+      ]
+    },
+    {
+      "path": "docs/rename/browser-storage-recovery.md",
+      "category": "migration-record",
+      "reason": "一次性迁移记录、验收证据或恢复文档，旧名是迁移说明的一部分",
+      "occurrences": 2,
+      "lines": [
+        3,
+        27
+      ]
+    },
+    {
+      "path": "docs/rename/data-integrity.json",
+      "category": "migration-record",
+      "reason": "一次性迁移记录、验收证据或恢复文档，旧名是迁移说明的一部分",
+      "occurrences": 2,
+      "lines": [
+        123,
+        124
+      ]
+    },
+    {
+      "path": "<仓外归档目录>/RILOOO-M2-过程资产归档-20261220/docs/rename/migration-log.json",
+      "original_path": "docs/rename/migration-log.json",
+      "status": "archived",
+      "category": "migration-record",
+      "reason": "一次性迁移记录、验收证据或恢复文档，旧名是迁移说明的一部分（已于 2026-12-20 G9 迁至仓外归档）",
+      "occurrences": 23,
+      "lines": [
+        3,
+        10,
+        19,
+        28,
+        36,
+        44,
+        52,
+        60,
+        68,
+        76,
+        84,
+        92,
+        100,
+        108,
+        116,
+        124,
+        132,
+        140,
+        148,
+        156,
+        164,
+        172,
+        180
+      ],
+      "absolute_path_lines": [
+        3
+      ]
+    },
+    {
+      "path": "<仓外归档目录>/RILOOO-M2-过程资产归档-20261220/docs/rename/migration-manifest-1796806881.json",
+      "original_path": "docs/rename/migration-manifest-1796806881.json",
+      "status": "archived",
+      "category": "migration-record",
+      "reason": "一次性迁移记录、验收证据或恢复文档，旧名是迁移说明的一部分（已于 2026-12-20 G9 迁至仓外归档）",
+      "occurrences": 23,
+      "lines": [
+        3,
+        10,
+        19,
+        28,
+        36,
+        44,
+        52,
+        60,
+        68,
+        76,
+        84,
+        92,
+        100,
+        108,
+        116,
+        124,
+        132,
+        140,
+        148,
+        156,
+        164,
+        172,
+        180
+      ],
+      "absolute_path_lines": [
+        3
+      ]
+    },
+    {
+      "path": "docs/rename/remaining-references.json",
+      "category": "migration-record",
+      "reason": "一次性迁移记录、验收证据或恢复文档，旧名是迁移说明的一部分",
+      "occurrences": 8,
+      "lines": [
+        4,
+        114,
+        142,
+        1088,
+        1108,
+        1113,
+        1118,
+        1127
+      ]
+    },
+    {
+      "path": "<仓外归档目录>/RILOOO-M2-过程资产归档-20261220/docs/reports/2026-12-08-审计报告.md",
+      "original_path": "docs/reports/2026-12-08-审计报告.md",
+      "status": "archived",
+      "category": "history",
+      "reason": "不可篡改的历史评审/审计/计划记录，保留原品牌名作为历史证据（已于 2026-12-20 G9 迁至仓外归档）",
+      "occurrences": 8,
+      "lines": [
+        29,
+        45,
+        46,
+        88,
+        114,
+        131,
+        176,
+        179
+      ]
+    },
+    {
+      "path": "<仓外归档目录>/RILOOO-M2-过程资产归档-20261220/docs/superpowers/plans/2026-12-07-content-workspace.md",
+      "original_path": "docs/superpowers/plans/2026-12-07-content-workspace.md",
+      "status": "archived",
+      "category": "history",
+      "reason": "不可篡改的历史评审/审计/计划记录，保留原品牌名作为历史证据（已于 2026-12-20 G9 迁至仓外归档）",
+      "occurrences": 2,
+      "lines": [
+        13,
+        34
+      ]
+    },
+    {
+      "path": "<仓外归档目录>/RILOOO-M2-过程资产归档-20261220/docs/superpowers/plans/2026-12-09-model-usage.md",
+      "original_path": "docs/superpowers/plans/2026-12-09-model-usage.md",
+      "status": "archived",
+      "category": "history",
+      "reason": "不可篡改的历史评审/审计/计划记录，保留原品牌名作为历史证据（已于 2026-12-20 G9 迁至仓外归档）",
+      "occurrences": 1,
+      "lines": [
+        17
+      ]
+    },
+    {
+      "path": "output/测试素材--b5e4e1e58b8d645c.md",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        6,
+        8
+      ],
+      "absolute_path_lines": [
+        8
+      ]
+    },
+    {
+      "path": "outputs/_analytics/_xhs_assets/14340ea5ab577d4545c69bbf5e360d82a16236bb75be268e8cc4e6fa691027bf.js",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "path": "outputs/_analytics/_xhs_assets/a283bcfcb0b8fb12f22385d041619322504d8cb4acd6b2148ae6c8b890220630.js",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "path": "outputs/_login/kuaishou.log",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 1,
+      "lines": [
+        1
+      ],
+      "absolute_path_lines": [
+        1
+      ]
+    },
+    {
+      "path": "outputs/_login/xiaohongshu.log",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 4,
+      "lines": [
+        20,
+        21,
+        25,
+        26
+      ],
+      "absolute_path_lines": [
+        20,
+        25
+      ]
+    },
+    {
+      "path": "outputs/_publish.log",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 41,
+      "lines": [
+        3,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        51,
+        87,
+        92,
+        128,
+        129,
+        130,
+        131,
+        136,
+        171,
+        172,
+        173,
+        174,
+        178,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        206,
+        211,
+        215,
+        220,
+        224,
+        245,
+        246,
+        247,
+        248,
+        252,
+        257,
+        261,
+        295
+      ],
+      "absolute_path_lines": [
+        3,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        51,
+        87,
+        92,
+        128,
+        129,
+        130,
+        131,
+        136,
+        171,
+        172,
+        173,
+        174,
+        178,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        206,
+        211,
+        215,
+        220,
+        224,
+        245,
+        246,
+        247,
+        248,
+        252,
+        257,
+        261,
+        295
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/Extension Rules/LOG",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        2
+      ],
+      "absolute_path_lines": [
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/Extension Scripts/LOG",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        2
+      ],
+      "absolute_path_lines": [
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/Extension State/LOG",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        2
+      ],
+      "absolute_path_lines": [
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/File System/Origins/LOG",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        2
+      ],
+      "absolute_path_lines": [
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/Local Storage/leveldb/LOG",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        3
+      ],
+      "absolute_path_lines": [
+        1,
+        3
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/Local Storage/leveldb/LOG.old",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        3
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/Service Worker/Database/LOG",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        3
+      ],
+      "absolute_path_lines": [
+        1,
+        3
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/Service Worker/Database/LOG.old",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        3
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/Session Storage/LOG",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        2
+      ],
+      "absolute_path_lines": [
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/Site Characteristics Database/LOG",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        2
+      ],
+      "absolute_path_lines": [
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/Sync Data/LevelDB/LOG",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        2
+      ],
+      "absolute_path_lines": [
+        1,
+        2
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/shared_proto_db/LOG",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        3
+      ],
+      "absolute_path_lines": [
+        1,
+        3
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/shared_proto_db/LOG.old",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        3
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/shared_proto_db/metadata/LOG",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        3
+      ],
+      "absolute_path_lines": [
+        1,
+        3
+      ]
+    },
+    {
+      "path": "outputs/_scratch/xhsprofile/Default/shared_proto_db/metadata/LOG.old",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        3
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/02f6377a0f1541b9b439294b63bd9b6a.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 1,
+      "lines": [
+        1
+      ],
+      "absolute_path_lines": [
+        1
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/11631ecfa318407d94019172bbd3dee5.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        1,
+        4
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/1796707221303-ye3tq5ows4.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 3,
+      "lines": [
+        22,
+        29,
+        37
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/1796715881138-h201udjyht.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 1,
+      "lines": [
+        30
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/1796724026690-w8g2zowgtki.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 1,
+      "lines": [
+        30
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/1796729720145-nackrm8dw1f.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 1,
+      "lines": [
+        18
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/1796740543314-kbxzmizfqp.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 7,
+      "lines": [
+        22,
+        27,
+        32,
+        37,
+        52,
+        57,
+        81
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/1796786028383-51dqxo6el68.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 4,
+      "lines": [
+        17,
+        22,
+        30,
+        38
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/1796786045943-aeuremjahnd.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        47,
+        71
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/3fa6968a88dd4f548321a1965b6d6c88.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 1,
+      "lines": [
+        1
+      ],
+      "absolute_path_lines": [
+        1
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/43c5a30bc0b746b89ced5aa79255c03c.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 1,
+      "lines": [
+        70
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/46502caaacce44a7a05bdfcca6c8264a.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 1,
+      "lines": [
+        1
+      ],
+      "absolute_path_lines": [
+        1
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/54c142a8eaf44df8a915b4d18a26eca5.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 2,
+      "lines": [
+        43,
+        71
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/5a4c64ecf8d64d49a9cf4998c7cf8329.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 4,
+      "lines": [
+        15,
+        37,
+        96,
+        99
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/72bff6a2f2a24f9a8866b2cda1be7bd4.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 3,
+      "lines": [
+        60,
+        76,
+        146
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/9d4befae27324ef9a396602a293dc28c.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 32,
+      "lines": [
+        50,
+        53,
+        132,
+        138,
+        169,
+        172,
+        175,
+        178,
+        184,
+        192,
+        195,
+        198,
+        201,
+        204,
+        207,
+        210,
+        215,
+        226,
+        229,
+        232,
+        240,
+        248,
+        251,
+        256,
+        262,
+        268,
+        277,
+        283,
+        286,
+        292,
+        295,
+        298
+      ]
+    },
+    {
+      "path": "outputs/_sessions/jobs/aaf0db1281954b77b1760bbe45a0191d.jsonl",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 4,
+      "lines": [
+        32,
+        51,
+        137,
+        142
+      ]
+    },
+    {
+      "path": "outputs/_sessions/web_web-1796706238286.json",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换",
+      "occurrences": 1,
+      "lines": [
+        1
+      ]
+    },
+    {
+      "path": "scripts/browser_storage_migration.js",
+      "category": "migration-tool",
+      "reason": "一次性迁移工具/测试；旧字串仅允许存在于迁移模块与迁移测试",
+      "occurrences": 2,
+      "lines": [
+        6,
+        17
+      ]
+    },
+    {
+      "path": "scripts/migrate_to_rilooo.py",
+      "category": "migration-tool",
+      "reason": "一次性迁移工具/测试；旧字串仅允许存在于迁移模块与迁移测试",
+      "occurrences": 6,
+      "lines": [
+        1,
+        34,
+        36,
+        38,
+        151,
+        258
+      ]
+    },
+    {
+      "path": "skills/builtin/real-lab-paper-promotion/NOTICE",
+      "category": "legal-attribution",
+      "reason": "版权/来源/许可记录，保留作者、上游链接与许可条款",
+      "occurrences": 1,
+      "lines": [
+        4
+      ]
+    },
+    {
+      "path": "skills/builtin/real-lab-paper-promotion/Rilooo-META.md",
+      "category": "legal-attribution",
+      "reason": "版权/来源/许可记录，保留作者、上游链接与许可条款",
+      "occurrences": 4,
+      "lines": [
+        6,
+        8,
+        9,
+        11
+      ]
+    },
+    {
+      "path": "skills/builtin/real-lab-paper2video-v1/NOTICE",
+      "category": "legal-attribution",
+      "reason": "版权/来源/许可记录，保留作者、上游链接与许可条款",
+      "occurrences": 1,
+      "lines": [
+        4
+      ]
+    },
+    {
+      "path": "skills/builtin/real-lab-paper2video-v1/Rilooo-META.md",
+      "category": "legal-attribution",
+      "reason": "版权/来源/许可记录，保留作者、上游链接与许可条款",
+      "occurrences": 4,
+      "lines": [
+        6,
+        8,
+        9,
+        11
+      ]
+    },
+    {
+      "path": "tests/frontend/browserStorageMigration.test.mjs",
+      "category": "migration-tool",
+      "reason": "一次性迁移工具/测试；旧字串仅允许存在于迁移模块与迁移测试",
+      "occurrences": 19,
+      "lines": [
+        43,
+        45,
+        48,
+        49,
+        60,
+        62,
+        64,
+        68,
+        72,
+        76,
+        78,
+        80,
+        84,
+        88,
+        92,
+        95,
+        100,
+        108,
+        112
+      ]
+    },
+    {
+      "path": "web/frontend/dist/assets/index-BjRZgoeG.js",
+      "category": "migration-tool-build",
+      "reason": "构建产物中仅剩迁移模块的前缀常量与主题兼容段，有截止日期",
+      "occurrences": 2,
+      "lines": [
+        74,
+        123
+      ]
+    },
+    {
+      "path": "web/frontend/dist/index.html",
+      "category": "migration-tool-build",
+      "reason": "构建产物中仅剩迁移模块的前缀常量与主题兼容段，有截止日期",
+      "occurrences": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "path": "web/frontend/index.html",
+      "category": "migration-tool",
+      "reason": "一次性迁移工具/测试；旧字串仅允许存在于迁移模块与迁移测试",
+      "occurrences": 1,
+      "lines": [
+        13
+      ]
+    },
+    {
+      "path": "web/frontend/src/lib/api.ts",
+      "category": "false-positive",
+      "reason": "DOM API releaseLock 的子串，不是品牌名",
+      "occurrences": 1,
+      "lines": [
+        289
+      ]
+    },
+    {
+      "path": "web/frontend/src/lib/browserStorageMigration.ts",
+      "category": "migration-tool",
+      "reason": "一次性迁移工具/测试；旧字串仅允许存在于迁移模块与迁移测试",
+      "occurrences": 3,
+      "lines": [
+        2,
+        4,
+        23
+      ]
+    }
+  ],
+  "legacy_filenames": [
+    {
+      "path": "docs/history/Easel-安全加固说明.md",
+      "category": "history",
+      "reason": "不可篡改的历史评审/审计/计划记录，保留原品牌名作为历史证据"
+    },
+    {
+      "path": "docs/history/Easel-技能库优化报告.md",
+      "category": "history",
+      "reason": "不可篡改的历史评审/审计/计划记录，保留原品牌名作为历史证据"
+    },
+    {
+      "path": "outputs/_publish/manual/easel-xiaohongshu-a55c89b3e697.zip",
+      "category": "user-content",
+      "reason": "用户原始内容/历史聊天/运行日志；按改名规格不做品牌全文替换"
+    }
+  ],
+  "external": [
+    {
+      "path": ".git/config",
+      "category": "upstream-attribution",
+      "reason": "Git remote 已改名为 upstream，URL 仍指向真实上游 ZJU-REAL/Easel，未伪造 Rilooo 仓库"
+    },
+    {
+      "path": "../归档/RILOOO-改名回滚备份-20261209-164612/",
+      "category": "rollback-backup",
+      "reason": "生产目录外的回滚备份，含旧名与旧结构，仅用于恢复，不是开发入口"
+    }
+  ],
+  "summary": {
+    "files_with_legacy_name": 72,
+    "archived_out_of_repo_files": 5,
+    "unclassified_files": 0,
+    "legacy_filenames": 3
+  }
+}

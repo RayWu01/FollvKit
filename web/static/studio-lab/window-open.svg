@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1200" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#F1EDE6"/>
+  <rect x="120" y="150" width="660" height="760" rx="10" fill="#E2DCD1"/>
+  <rect x="160" y="190" width="580" height="680" fill="#CBD8D5"/>
+  <path d="M160 190h290v680H160z" fill="#B9CBC7"/>
+  <rect x="450" y="190" width="16" height="680" fill="#F5F2EC"/>
+  <rect x="160" y="520" width="580" height="14" fill="#F5F2EC"/>
+  <circle cx="600" cy="380" r="58" fill="#F4D8A8"/>
+  <path d="M430 870h140v80H430z" fill="#8A7560"/>
+  <text x="450" y="1040" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="46" fill="#3C3A35" text-anchor="middle">开窗 · 环境声进来</text>
+  <text x="450" y="1100" font-family="PingFang SC, Noto Sans SC, sans-serif" font-size="28" fill="#7A7367" text-anchor="middle">示例素材 · 非真实拍摄</text>
+</svg>

@@ -1,0 +1,53 @@
+/* Button · 4 变体 × 2 尺寸；圆角取 --radius-sm，主色取 --accent-primary。 */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-weight: var(--fw-medium);
+  white-space: nowrap;
+  transition: background-color var(--t-fast), border-color var(--t-fast), color var(--t-fast);
+}
+.button:disabled { opacity: 0.45; }
+
+/* ---- 尺寸 ---- */
+.md { height: 34px; padding: 0 var(--space-4); font-size: var(--fs-body); }
+.sm { height: 28px; padding: 0 var(--space-3); font-size: var(--fs-small); }
+.iconOnly.md { width: 34px; padding: 0; }
+.iconOnly.sm { width: 28px; padding: 0; }
+.block { width: 100%; }
+
+/* ---- 变体 ---- */
+.primary {
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: var(--text-on-accent);
+}
+.primary:hover:not(:disabled) { background: var(--accent-hover); border-color: var(--accent-hover); }
+
+.secondary {
+  background: var(--bg-surface);
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+.secondary:hover:not(:disabled) { background: var(--bg-hover); }
+
+.ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--text-secondary);
+}
+.ghost:hover:not(:disabled) { background: var(--bg-hover); color: var(--text-primary); }
+
+.danger {
+  background: var(--bg-surface);
+  border-color: var(--border-strong);
+  color: var(--status-danger-fg);
+}
+.danger:hover:not(:disabled) { background: var(--status-danger-bg); border-color: var(--status-danger-fg); }
+
+.icon { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.label { display: inline-flex; align-items: center; }

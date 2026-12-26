@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "ithome",
+      "label": "IT之家",
+      "type": "rss",
+      "url": "https://www.ithome.com/rss/",
+      "refresh_seconds": 900,
+      "max_stale_seconds": 86400,
+      "categories": ["tech", "gadget"]
+    },
+    {
+      "id": "qbitai",
+      "label": "量子位",
+      "type": "rss",
+      "url": "https://www.qbitai.com/feed",
+      "refresh_seconds": 1800,
+      "max_stale_seconds": 86400,
+      "categories": ["ai"]
+    }
+  ]
+}
